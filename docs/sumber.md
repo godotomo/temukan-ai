@@ -312,3 +312,45 @@ Agar TEMUKAN AI dapat dipertanggungjawabkan ketika diajukan kepada kementerian, 
 Dengan demikian, TEMUKAN AI akan berfungsi sebagai **lapisan pencarian, pemahaman, pencocokan, dan pendampingan akses terhadap program serta layanan**, bukan sebagai lembaga pemerintah atau penentu penerima bantuan.
 
 Langkah berikutnya yang paling bermanfaat adalah menyusun **Master Register Sumber Resmi Pemerintah dalam format Excel**, berisi ratusan entri potensial yang dikelompokkan berdasarkan kementerian, lembaga, kategori, domain, metode akses data, dan status verifikasi.
+
+---
+
+## **14. Perluasan katalog sumber pemerintah (Registry v2)**
+
+Katalog awal pada starter berisi 33 sumber. Registry v2 menambahkan sumber lintas sektor dan daerah, antara lain:
+
+| Sumber | Tautan | Kegunaan TEMUKAN AI |
+|---|---|---|
+| BPJPH | https://bpjph.halal.go.id/ | Kebijakan dan layanan jaminan produk halal |
+| SiHALAL | https://ptsp.halal.go.id/ | Portal layanan pengajuan sertifikasi halal; pengguna diarahkan ke portal resmi |
+| BPJS Ketenagakerjaan | https://www.bpjsketenagakerjaan.go.id/ | Program jaminan sosial ketenagakerjaan |
+| Kementerian Kesehatan | https://kemkes.go.id/ | Program dan layanan kesehatan |
+| SATUSEHAT | https://satusehat.kemkes.go.id/ | Layanan kesehatan digital; tidak mengakses rekam medis |
+| Kementerian Koperasi / UMKM | https://kop.go.id/ · https://umkm.go.id/ | Pemberdayaan koperasi dan UMKM |
+| KKP | https://kkp.go.id/ | Perikanan, budidaya, dan kelautan |
+| DJP | https://www.pajak.go.id/ | Administrasi dan edukasi perpajakan |
+| BKN | https://www.bkn.go.id/ | Informasi ASN dan seleksi aparatur |
+| Ombudsman RI | https://ombudsman.go.id/ | Pengaduan pelayanan publik |
+| Domain.go.id | https://domain.go.id/ | Discovery domain instansi pemerintah |
+| Direktori K/L Indonesia.go.id | https://indonesia.go.id/profile/kementerian-lembaga | Penemuan portal resmi kementerian/lembaga |
+| Galura Data Jabar | https://galura.jabarprov.go.id/ | Dataset terbuka Jawa Barat |
+| Pemprov Jawa Barat | https://jabarprov.go.id/ | Informasi program dan layanan daerah |
+| Pemkab Cianjur / BPS Cianjur | https://cianjurkab.go.id/ · https://cianjurkab.bps.go.id/ | Program dan statistik tingkat kabupaten |
+
+Sumber tambahan lain dalam JSON v2 mencakup Kementerian Agama, Perindustrian, Kehutanan, Lingkungan Hidup, Desa, Transmigrasi, Perhubungan, Komdigi, Keuangan, Bappenas, ESDM, Kemlu, BNPB, BRIN, Komnas HAM, BSSN, ANRI, Perpusnas, BPOM, KPU, Dukcapil, PPATK, KPPU, dan LPS.
+
+**Penting:** direktori domain dan direktori kementerian/lembaga adalah alat penemuan kandidat. Setiap tautan tetap harus diverifikasi ke instansi pemilik. Penambahan ke katalog tidak berarti izin crawling diberikan.
+
+### Sumber penemuan dan data daerah
+
+- [Domain.go.id](https://domain.go.id/) — referensi tata kelola domain instansi .go.id dan .desa.id.
+- [Direktori Kementerian/Lembaga Indonesia.go.id](https://indonesia.go.id/profile/kementerian-lembaga) — direktori penemuan situs instansi.
+- [Portal Satu Data Indonesia](https://data.go.id/) — katalog data pusat dan daerah.
+- [Galura Data Jawa Barat](https://galura.jabarprov.go.id/) — portal data terbuka Jawa Barat.
+- [Ekosistem Data Jabar](https://data.jabarprov.go.id/) — pintu masuk ekosistem data provinsi.
+
+Untuk cakupan nasional, sumber provinsi, kabupaten/kota, kecamatan, dan desa harus ditambahkan secara bertahap dengan identitas wilayah, bukan menganggap satu portal pusat sudah mencakup semua layanan lokal.
+
+### Status dan pengamanan
+
+Katalog gabungan v2 berisi 74 entri kandidat (33 entri awal + 41 entri tambahan). Semua endpoint tambahan tetap nonaktif dan berstatus izin/verifikasi pending, kecuali kanal manual yang tidak di-fetch. Tidak boleh mengakses data peserta BPJS, rekam medis SATUSEHAT, data penerima bansos, NIK, atau akun individual.
