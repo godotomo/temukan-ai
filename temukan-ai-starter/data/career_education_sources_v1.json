@@ -662,11 +662,11 @@
     },
     {
       "code": "PPDB_DAERAH",
-      "name": "Portal SPMB/PPDB pemerintah daerah",
-      "url": "https://spmb.kemendikdasmen.go.id/",
+      "name": "Informasi SPMB Kemendikdasmen dan direktori SPMB daerah",
+      "url": "https://pauddikdaspnfi.kemendikdasmen.go.id/layanan/spmb",
       "source_type": "school_admission",
       "owner": "Kemendikdasmen/Pemda",
-      "scope": "Penerimaan murid baru; sistem, jadwal dan domain operasional dapat berbeda per daerah",
+      "scope": "Kebijakan, juknis, dan informasi SPMB daerah; pendaftaran operasional dilakukan melalui portal pemerintah daerah masing-masing, bukan satu portal nasional tunggal.",
       "discovery_confidence": "medium",
       "authority_level": "A",
       "verification_status": "pending",
@@ -691,6 +691,22 @@
       "access_method": "manual_review",
       "refresh_policy": "event_driven_plus_weekly_check",
       "notes": "Kandidat kanal resmi. Verifikasi domain, pengelola, redirect, pengumuman terbaru, syarat penggunaan, dan izin pengambilan data sebelum ingestion. Status pendaftaran tidak boleh disimpulkan dari homepage."
+    },
+    {
+      "code": "PKN_STAN",
+      "name": "SPMB Politeknik Keuangan Negara STAN",
+      "url": "https://spmb.pknstan.ac.id/",
+      "source_type": "civil_service_school",
+      "owner": "Kementerian Keuangan/PKN STAN",
+      "scope": "Seleksi penerimaan mahasiswa baru PKN STAN; jalur lulusan pendidikan menengah dan pendidikan tinggi sesuai pengumuman tahunan.",
+      "discovery_confidence": "high",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "event_driven_plus_weekly_check",
+      "notes": "Portal pendaftaran PKN STAN; verifikasi setiap pengumuman, status jalur, ketentuan ikatan dinas, dan hubungan pendaftaran dengan SSCASN pada tahun seleksi berjalan."
     }
   ]
 }
