@@ -49,7 +49,8 @@ INSERT INTO gsr_v2_seed(code,source_name,domain,url,method,frequency,notes,categ
 ('JABAR_GALURA','Galura Data Jawa Barat','jabarprov.go.id','https://galura.jabarprov.go.id/','open_dataset','weekly','Portal dataset terbuka Jawa Barat; dokumentasi dan izin penggunaan tiap dataset tetap diperiksa.','usaha,pendidikan,pekerjaan,pertanian,rumah,pengelolaan-keuangan'),
 ('JABAR_PORTAL','Portal Pemerintah Provinsi Jawa Barat','jabarprov.go.id','https://jabarprov.go.id/','public_web','weekly','Informasi program, layanan, dan pengumuman Pemerintah Provinsi Jawa Barat.','usaha,pendidikan,pekerjaan,hukum,bisnis,pertanian,rumah'),
 ('CIANJUR_KAB','Pemerintah Kabupaten Cianjur','cianjurkab.go.id','https://cianjurkab.go.id/','public_web','weekly','Portal pemerintah kabupaten untuk pengumuman dan program daerah; validasi tautan dinas dan unit pelaksana.','usaha,pendidikan,pekerjaan,hukum,bisnis,pertanian,rumah'),
-('BPS_CIANJUR','BPS Kabupaten Cianjur','cianjurkab.bps.go.id','https://cianjurkab.bps.go.id/','open_dataset','monthly','Statistik resmi Kabupaten Cianjur untuk konteks wilayah dan perencanaan; bukan dasar tunggal kelayakan program.','usaha,pendidikan,pekerjaan,bisnis,pertanian,rumah,pengelolaan-keuangan');
+('BPS_CIANJUR','BPS Kabupaten Cianjur','cianjurkab.bps.go.id','https://cianjurkab.bps.go.id/','open_dataset','monthly','Statistik resmi Kabupaten Cianjur untuk konteks wilayah dan perencanaan; bukan dasar tunggal kelayakan program.','usaha,pendidikan,pekerjaan,bisnis,pertanian,rumah,pengelolaan-keuangan'),
+('JDIH_BPJPH','JDIH BPJPH','halal.go.id','https://jdih.halal.go.id/','public_web','monthly','Dokumentasi dan informasi hukum resmi BPJPH; verifikasi status berlaku setiap dokumen sebelum digunakan.','hukum,usaha,bisnis');
 
 INSERT INTO organizations(name,organization_type,official_domain,verification_status)
 SELECT DISTINCT source_name,'government',domain,'pending' FROM gsr_v2_seed
@@ -77,8 +78,8 @@ INSERT INTO source_categories(source_id,category_id,relevance)
 SELECT s.id,c.id,'primary'
 FROM gsr_v2_seed x
 JOIN sources s ON s.source_code=x.code
-CROSS JOIN LATERAL unnest(string_to_array(x.category_slugs,',')) AS slug
-JOIN categories c ON c.slug=slug
+CROSS JOIN LATERAL unnest(string_to_array(x.category_slugs,',')) AS category_slug(slug)
+JOIN categories c ON c.slug=category_slug.slug
 ON CONFLICT DO NOTHING;
 
 COMMIT;
