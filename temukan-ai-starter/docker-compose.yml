@@ -13,6 +13,7 @@ services:
       - ./database/migrations/003_government_source_registry_v2.sql:/docker-entrypoint-initdb.d/003_government_source_registry_v2.sql:ro
       - ./database/migrations/004_ministry_master_registry.sql:/docker-entrypoint-initdb.d/004_ministry_master_registry.sql:ro
       - ./database/migrations/005_career_education_opportunity_registry.sql:/docker-entrypoint-initdb.d/005_career_education_opportunity_registry.sql:ro
+      - ./database/migrations/006_problem_category_source_registry.sql:/docker-entrypoint-initdb.d/006_problem_category_source_registry.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-temukan_app} -d ${POSTGRES_DB:-temukan}"]
       interval: 5s
