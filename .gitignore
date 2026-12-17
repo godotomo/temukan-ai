@@ -1,0 +1,6 @@
+.DS_Store
+.cbuddy/
+**/__pycache__/
+*.py[cod]
+.venv/
+.env

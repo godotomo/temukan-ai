@@ -1,0 +1,43 @@
+# TEMUKAN AI — Starter Repository
+
+Fondasi awal: mobile-web-first, API-first, dan Android Kotlin-ready.
+
+## Isi
+- `docs/PRD.md`: kebutuhan produk.
+- `docs/DATABASE_SPEC.md`: spesifikasi database.
+- `apps/api`: starter FastAPI.
+- `database/001_initial.sql`: skema PostgreSQL dan seed delapan kategori.
+- `docker-compose.yml`: development lokal.
+
+## Menjalankan
+1. `cp .env.example .env`
+2. Ubah `POSTGRES_PASSWORD` menjadi password development yang kuat.
+3. `docker compose up --build`
+4. Buka `http://localhost:8000/docs`.
+5. Liveness: `/api/v1/health/live`; readiness: `/api/v1/health/ready`.
+
+Skema SQL dimuat otomatis hanya ketika PostgreSQL membuat data volume baru. Jika volume lama sudah ada dan ingin mengulang database development, setelah memastikan tidak ada data yang perlu disimpan jalankan `docker compose down -v`, lalu `docker compose up --build`.
+
+## Endpoint awal
+- `GET /api/v1/health/live`
+- `GET /api/v1/health/ready`
+- `GET /api/v1/categories`
+- `GET /api/v1/opportunities`
+- `POST /api/v1/problems`
+
+`POST /problems` belum memiliki autentikasi dan hanya cocok untuk pengujian lokal. Jangan masukkan data pribadi nyata. Sebelum pilot publik, wajib tambahkan OIDC/session, RBAC, otorisasi kepemilikan, rate limit, consent, audit, migration Alembic, tests, dan review keamanan.
+
+## Menjalankan API di luar Docker
+Python 3.11+:
+```bash
+cd apps/api
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+export DATABASE_URL='postgresql+psycopg://...'
+uvicorn app.main:app --reload --port 8000
+```
+Pastikan database telah dibuat dan `database/001_initial.sql` dijalankan.
+
+## Status
+Starter ini belum production-ready dan belum mencakup authentication, admin workflow, AI/RAG, matching, integrasi sumber resmi, notifikasi, atau observability produksi.
