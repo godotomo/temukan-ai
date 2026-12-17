@@ -1010,8 +1010,8 @@
       "code": "JABAR_GALURA",
       "name": "Galura Data Jawa Barat",
       "organization": "Pemerintah Provinsi Jawa Barat",
-      "domain": "jabarprov.go.id",
-      "url": "https://galura.jabarprov.go.id/",
+      "domain": "data.jabarprov.go.id",
+      "url": "https://data.jabarprov.go.id/",
       "categories": [
         "usaha",
         "pendidikan",
@@ -1022,7 +1022,7 @@
       ],
       "access_method": "open_dataset",
       "frequency": "weekly",
-      "notes": "Portal dataset terbuka Jawa Barat; dokumentasi dan izin penggunaan tiap dataset tetap diperiksa."
+      "notes": "Portal Ekosistem Data Jabar; menautkan Galura (data terbuka), Sadata (internal perangkat daerah), dan Sapeta (geospasial). Verifikasi dataset dan ketentuan pemanfaatan sebelum integrasi."
     },
     {
       "code": "JABAR_PORTAL",
@@ -1080,10 +1080,25 @@
       "access_method": "open_dataset",
       "frequency": "monthly",
       "notes": "Statistik resmi Kabupaten Cianjur untuk konteks wilayah dan perencanaan; bukan dasar tunggal kelayakan program."
+    },
+    {
+      "code": "JDIH_BPJPH",
+      "name": "JDIH BPJPH",
+      "organization": "Badan Penyelenggara Jaminan Produk Halal",
+      "domain": "halal.go.id",
+      "url": "https://jdih.halal.go.id/",
+      "categories": [
+        "hukum",
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Dokumentasi dan informasi hukum resmi BPJPH; verifikasi status berlaku setiap dokumen sebelum digunakan."
     }
   ],
-  "source_count": 74,
-  "added_in_v2": 41,
+  "source_count": 75,
+  "added_in_v2": 42,
   "discovery_policy": {
     "official_directory_sources": [
       "https://domain.go.id/",
