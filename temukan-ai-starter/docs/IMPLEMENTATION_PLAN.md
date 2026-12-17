@@ -10,8 +10,3 @@
 8. Tambahkan RAG/AI setelah katalog dan evidence berkualitas.
 9. Pilot dan evaluasi lintas wilayah.
 10. Bangun Android Kotlin menggunakan OpenAPI yang sama.
-
-
-## Government Source Registry v1
-
-Implemented as an initial registry layer: 33 candidate government sources, endpoint metadata, category mappings, sync logs, source records, read-only API listing, and a disabled-by-default HTTPS fetch primitive. Before live ingestion, complete source-by-source terms/permission review, RBAC/admin UI, connector-specific parsers, scheduler/worker, rate limits, and PostgreSQL integration tests.

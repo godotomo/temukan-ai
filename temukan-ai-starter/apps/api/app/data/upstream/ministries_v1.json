@@ -1,0 +1,875 @@
+{
+  "registry_version": "1.0.0",
+  "as_of": "2026-12-17",
+  "scope": "49 kementerian Kabinet Merah Putih (7 kementerian koordinator dan 42 kementerian)",
+  "count": 49,
+  "source_of_truth": {
+    "name": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet",
+    "url": "https://setkab.go.id/profil-kabinet/",
+    "supporting_directory": "https://indonesia.go.id/profile/kementerian-lembaga"
+  },
+  "policy": {
+    "endpoint_enabled_by_default": false,
+    "verification_status": "pending",
+    "permission_status": "pending",
+    "note": "Daftar dan portal berasal dari direktori resmi. Penetapan ini tidak berarti setiap halaman atau endpoint telah diuji atau boleh di-crawl."
+  },
+  "categories": [
+    "usaha",
+    "pendidikan",
+    "pekerjaan",
+    "hukum",
+    "bisnis",
+    "pertanian",
+    "rumah",
+    "pengelolaan-keuangan"
+  ],
+  "ministries": [
+    {
+      "code": "KEMENKO_POLKAM",
+      "name": "Kementerian Koordinator Bidang Politik dan Keamanan",
+      "government_type": "coordinating",
+      "official_portal": "https://polkam.go.id/",
+      "official_domain": "polkam.go.id",
+      "categories": [
+        "hukum",
+        "pekerjaan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKO_KUMHAM_IMIPAS",
+      "name": "Kementerian Koordinator Bidang Hukum, Hak Asasi Manusia, Imigrasi, dan Pemasyarakatan",
+      "government_type": "coordinating",
+      "official_portal": "https://kumham-imipas.go.id/",
+      "official_domain": "kumham-imipas.go.id",
+      "categories": [
+        "hukum"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKO_EKON",
+      "name": "Kementerian Koordinator Bidang Perekonomian",
+      "government_type": "coordinating",
+      "official_portal": "https://www.ekon.go.id/",
+      "official_domain": "ekon.go.id",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pengelolaan-keuangan"
+      ],
+      "related_source_codes": [
+        "KUR_EKON"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKO_PMK",
+      "name": "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+      "government_type": "coordinating",
+      "official_portal": "https://www.kemenkopmk.go.id/",
+      "official_domain": "kemenkopmk.go.id",
+      "categories": [
+        "pendidikan",
+        "pekerjaan",
+        "rumah"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKO_INFRA",
+      "name": "Kementerian Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan",
+      "government_type": "coordinating",
+      "official_portal": "https://kemenkoinfra.go.id/",
+      "official_domain": "kemenkoinfra.go.id",
+      "categories": [
+        "rumah",
+        "pertanian",
+        "usaha"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKO_PEMBERDAYAAN",
+      "name": "Kementerian Koordinator Bidang Pemberdayaan Masyarakat",
+      "government_type": "coordinating",
+      "official_portal": "https://pemberdayaan.go.id/",
+      "official_domain": "pemberdayaan.go.id",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKO_PANGAN",
+      "name": "Kementerian Koordinator Bidang Pangan",
+      "government_type": "coordinating",
+      "official_portal": "https://kemenkopangan.go.id/",
+      "official_domain": "kemenkopangan.go.id",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [
+        "BAPANAS"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "SETNEG",
+      "name": "Kementerian Sekretariat Negara",
+      "government_type": "ministry",
+      "official_portal": "https://www.setneg.go.id/",
+      "official_domain": "setneg.go.id",
+      "categories": [
+        "hukum",
+        "pendidikan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENDAGRI",
+      "name": "Kementerian Dalam Negeri",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemendagri.go.id/",
+      "official_domain": "kemendagri.go.id",
+      "categories": [
+        "hukum",
+        "rumah",
+        "usaha"
+      ],
+      "related_source_codes": [
+        "DUKCAPIL"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMLU",
+      "name": "Kementerian Luar Negeri",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemlu.go.id/",
+      "official_domain": "kemlu.go.id",
+      "categories": [
+        "pekerjaan",
+        "pendidikan",
+        "hukum"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMHAN",
+      "name": "Kementerian Pertahanan",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemhan.go.id/",
+      "official_domain": "kemhan.go.id",
+      "categories": [
+        "pekerjaan",
+        "pendidikan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENAG",
+      "name": "Kementerian Agama",
+      "government_type": "ministry",
+      "official_portal": "https://kemenag.go.id/",
+      "official_domain": "kemenag.go.id",
+      "categories": [
+        "pendidikan",
+        "usaha"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKUM",
+      "name": "Kementerian Hukum",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemenkum.go.id/",
+      "official_domain": "kemenkum.go.id",
+      "categories": [
+        "hukum",
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [
+        "BPHN",
+        "JDIHN",
+        "PERATURAN"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENHAM",
+      "name": "Kementerian Hak Asasi Manusia",
+      "government_type": "ministry",
+      "official_portal": "https://kemenham.go.id/",
+      "official_domain": "kemenham.go.id",
+      "categories": [
+        "hukum"
+      ],
+      "related_source_codes": [
+        "KOMNASHAM"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENIMIPAS",
+      "name": "Kementerian Imigrasi dan Pemasyarakatan",
+      "government_type": "ministry",
+      "official_portal": "https://kemenimipas.go.id/",
+      "official_domain": "kemenimipas.go.id",
+      "categories": [
+        "pekerjaan",
+        "hukum"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKEU",
+      "name": "Kementerian Keuangan",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemenkeu.go.id/",
+      "official_domain": "kemenkeu.go.id",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pengelolaan-keuangan"
+      ],
+      "related_source_codes": [
+        "DJP"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENDIKDASMEN",
+      "name": "Kementerian Pendidikan Dasar dan Menengah",
+      "government_type": "ministry",
+      "official_portal": "https://kemendikdasmen.go.id/",
+      "official_domain": "kemendikdasmen.go.id",
+      "categories": [
+        "pendidikan"
+      ],
+      "related_source_codes": [
+        "PIP_DIKDASMEN"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMDIKTISAINTEK",
+      "name": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "government_type": "ministry",
+      "official_portal": "https://kemdiktisaintek.go.id/",
+      "official_domain": "kemdiktisaintek.go.id",
+      "categories": [
+        "pendidikan",
+        "pekerjaan",
+        "usaha"
+      ],
+      "related_source_codes": [
+        "KIP_KULIAH",
+        "BEASISWA_KMD",
+        "PDDIKTI"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENBUD",
+      "name": "Kementerian Kebudayaan",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemenbud.go.id/",
+      "official_domain": "kemenbud.go.id",
+      "categories": [
+        "pendidikan",
+        "usaha"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKES",
+      "name": "Kementerian Kesehatan",
+      "government_type": "ministry",
+      "official_portal": "https://kemkes.go.id/",
+      "official_domain": "kemkes.go.id",
+      "categories": [
+        "rumah"
+      ],
+      "related_source_codes": [
+        "SATUSEHAT"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENSOS",
+      "name": "Kementerian Sosial",
+      "government_type": "ministry",
+      "official_portal": "https://kemensos.go.id/",
+      "official_domain": "kemensos.go.id",
+      "categories": [
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "related_source_codes": [
+        "PERLINSOS",
+        "CEKBANSOS"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMNAKER",
+      "name": "Kementerian Ketenagakerjaan",
+      "government_type": "ministry",
+      "official_portal": "https://kemnaker.go.id/",
+      "official_domain": "kemnaker.go.id",
+      "categories": [
+        "pekerjaan",
+        "pendidikan",
+        "usaha"
+      ],
+      "related_source_codes": [
+        "KEMNAKER_SKILLHUB",
+        "KEMNAKER_KARIRHUB"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KP2MI",
+      "name": "Kementerian Pelindungan Pekerja Migran Indonesia",
+      "government_type": "ministry",
+      "official_portal": "https://kp2mi.go.id/",
+      "official_domain": "kp2mi.go.id",
+      "categories": [
+        "pekerjaan",
+        "hukum"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENPERIN",
+      "name": "Kementerian Perindustrian",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemenperin.go.id/",
+      "official_domain": "kemenperin.go.id",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pekerjaan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENDAG",
+      "name": "Kementerian Perdagangan",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemendag.go.id/",
+      "official_domain": "kemendag.go.id",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "ESDM",
+      "name": "Kementerian Energi dan Sumber Daya Mineral",
+      "government_type": "ministry",
+      "official_portal": "https://www.esdm.go.id/",
+      "official_domain": "esdm.go.id",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "rumah"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "PU",
+      "name": "Kementerian Pekerjaan Umum",
+      "government_type": "ministry",
+      "official_portal": "https://pu.go.id/",
+      "official_domain": "pu.go.id",
+      "categories": [
+        "rumah",
+        "usaha"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "PKP",
+      "name": "Kementerian Perumahan dan Kawasan Permukiman",
+      "government_type": "ministry",
+      "official_portal": "https://pkp.go.id/",
+      "official_domain": "pkp.go.id",
+      "categories": [
+        "rumah"
+      ],
+      "related_source_codes": [
+        "RUMAH_GO_ID"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENDESA",
+      "name": "Kementerian Desa dan Pembangunan Daerah Tertinggal",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemendesa.go.id/",
+      "official_domain": "kemendesa.go.id",
+      "categories": [
+        "usaha",
+        "pertanian",
+        "pendidikan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "TRANSMIGRASI",
+      "name": "Kementerian Transmigrasi",
+      "government_type": "ministry",
+      "official_portal": "https://www.transmigrasi.go.id/",
+      "official_domain": "transmigrasi.go.id",
+      "categories": [
+        "pekerjaan",
+        "usaha",
+        "rumah"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENHUB",
+      "name": "Kementerian Perhubungan",
+      "government_type": "ministry",
+      "official_portal": "https://www.dephub.go.id/",
+      "official_domain": "dephub.go.id",
+      "categories": [
+        "pekerjaan",
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KOMDIGI",
+      "name": "Kementerian Komunikasi dan Digital",
+      "government_type": "ministry",
+      "official_portal": "https://www.komdigi.go.id/",
+      "official_domain": "komdigi.go.id",
+      "categories": [
+        "pendidikan",
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [
+        "DOMAIN_GO_ID"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMTAN",
+      "name": "Kementerian Pertanian",
+      "government_type": "ministry",
+      "official_portal": "https://pertanian.go.id/",
+      "official_domain": "pertanian.go.id",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [
+        "CYBEX"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEHUTANAN",
+      "name": "Kementerian Kehutanan",
+      "government_type": "ministry",
+      "official_portal": "https://www.kehutanan.go.id/",
+      "official_domain": "kehutanan.go.id",
+      "categories": [
+        "pertanian",
+        "usaha"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KKP",
+      "name": "Kementerian Kelautan dan Perikanan",
+      "government_type": "ministry",
+      "official_portal": "https://kkp.go.id/",
+      "official_domain": "kkp.go.id",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "ATR_BPN",
+      "name": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional",
+      "government_type": "ministry",
+      "official_portal": "https://www.atrbpn.go.id/",
+      "official_domain": "atrbpn.go.id",
+      "categories": [
+        "rumah",
+        "usaha",
+        "hukum"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "BAPPENAS",
+      "name": "Kementerian Perencanaan Pembangunan Nasional/Bappenas",
+      "government_type": "ministry",
+      "official_portal": "https://www.bappenas.go.id/",
+      "official_domain": "bappenas.go.id",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "pertanian",
+        "rumah"
+      ],
+      "related_source_codes": [
+        "SDI"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "PANRB",
+      "name": "Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "government_type": "ministry",
+      "official_portal": "https://www.menpan.go.id/",
+      "official_domain": "menpan.go.id",
+      "categories": [
+        "pekerjaan",
+        "hukum"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "BUMN",
+      "name": "Kementerian Badan Usaha Milik Negara",
+      "government_type": "ministry",
+      "official_portal": "https://www.bumn.go.id/",
+      "official_domain": "bumn.go.id",
+      "categories": [
+        "pekerjaan",
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENDUKBANGGA",
+      "name": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "government_type": "ministry",
+      "official_portal": "https://www.bkkbn.go.id/",
+      "official_domain": "bkkbn.go.id",
+      "categories": [
+        "rumah",
+        "pendidikan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KLH",
+      "name": "Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemenlh.go.id/",
+      "official_domain": "kemenlh.go.id",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "rumah"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "BKPM",
+      "name": "Kementerian Investasi dan Hilirisasi/Badan Koordinasi Penanaman Modal",
+      "government_type": "ministry",
+      "official_portal": "https://www.bkpm.go.id/",
+      "official_domain": "bkpm.go.id",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [
+        "OSS"
+      ],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENKOP",
+      "name": "Kementerian Koperasi",
+      "government_type": "ministry",
+      "official_portal": "https://kop.go.id/",
+      "official_domain": "kop.go.id",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENUMKM",
+      "name": "Kementerian Usaha Mikro, Kecil, dan Menengah",
+      "government_type": "ministry",
+      "official_portal": "https://umkm.go.id/",
+      "official_domain": "umkm.go.id",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENPAR",
+      "name": "Kementerian Pariwisata",
+      "government_type": "ministry",
+      "official_portal": "https://kemenpar.go.id/",
+      "official_domain": "kemenpar.go.id",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pekerjaan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "EKRAF",
+      "name": "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif",
+      "government_type": "ministry",
+      "official_portal": "https://ekraf.go.id/",
+      "official_domain": "ekraf.go.id",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pekerjaan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENPPPA",
+      "name": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemenpppa.go.id/",
+      "official_domain": "kemenpppa.go.id",
+      "categories": [
+        "hukum",
+        "pekerjaan",
+        "pendidikan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "KEMENPORA",
+      "name": "Kementerian Pemuda dan Olahraga",
+      "government_type": "ministry",
+      "official_portal": "https://www.kemenpora.go.id/",
+      "official_domain": "kemenpora.go.id",
+      "categories": [
+        "pendidikan",
+        "pekerjaan",
+        "usaha"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    },
+    {
+      "code": "HAJI",
+      "name": "Kementerian Haji dan Umrah",
+      "government_type": "ministry",
+      "official_portal": "https://haji.go.id/",
+      "official_domain": "haji.go.id",
+      "categories": [
+        "usaha",
+        "pekerjaan"
+      ],
+      "related_source_codes": [],
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "discovery_basis": "Sekretariat Kabinet Republik Indonesia — Profil Kabinet Merah Putih; tautan portal resmi kementerian."
+    }
+  ]
+}

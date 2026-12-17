@@ -1,0 +1,7 @@
+# Runtime dependencies plus local development, migration, testing, and SQL-validation tools.
+-r requirements.txt
+alembic>=1.14,<2.0
+httpx2>=2.0,<3.0
+pglast>=6.2,<8.0
+pytest>=8.3,<9.0
+ruff>=0.9,<1.0

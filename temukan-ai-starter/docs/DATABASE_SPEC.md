@@ -146,8 +146,3 @@ Semua perubahan skema melalui Alembic/version control. Uji migration pada databa
 ## 10. Keputusan yang masih perlu validasi
 
 OIDC provider; guest account strategy; retensi problem text dan AI trace; kode wilayah dan jadwal sinkronisasi; batas penyimpanan snapshot; kebutuhan PostGIS; kebutuhan multi-tenant mitra.
-
-
-## Government Source Registry (migration 002)
-
-Registry sumber pemerintah menambah metadata pada `sources` dan tabel `source_endpoints`, `source_categories`, `source_sync_logs`, serta `source_records`. Rincian kolom, status, kebijakan akses, dan alur pengambilan data ada di `GOVERNMENT_SOURCE_REGISTRY.md`. Semua endpoint awal dinonaktifkan dan berstatus izin pending sampai diverifikasi.
