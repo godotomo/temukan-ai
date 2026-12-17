@@ -26,8 +26,9 @@ Daftar ini adalah **registry sumber**, bukan klaim bahwa semua program sedang di
 | Polri | [Penerimaan Polri](https://penerimaan.polri.go.id/) |
 | PTN | [SNPMB](https://snpmb.id/) |
 | PTKIN | [SPAN-PTKIN](https://span.ptkin.ac.id/), [UM-PTKIN](https://um.ptkin.ac.id/) |
+| PKN STAN | [SPMB PKN STAN](https://spmb.pknstan.ac.id/) |
 | Beasiswa | [LPDP](https://lpdp.kemenkeu.go.id/), [KIP Kuliah](https://kip-kuliah.kemdiktisaintek.go.id/), [Beasiswa Indonesia Bangkit](https://beasiswa.kemenag.go.id/) |
-| Pendidikan vokasi | [JARVIS Kemenperin](https://jarvis.kemenperin.go.id/), [SIPENCATAR Kemenhub](https://sipencatar.kemenhub.go.id/) |
+| Pendidikan vokasi | [JARVIS Kemenperin](https://jarvis.kemenperin.go.id/), [SIPENCATAR Kemenhub](https://sipencatar.kemenhub.go.id/), [SPMB PKN STAN](https://spmb.pknstan.ac.id/) |
 | Pelatihan/magang/kerja | [Skillhub](https://skillhub.kemnaker.go.id/), [Maganghub](https://app.maganghub.kemnaker.go.id/lowongan), [Karirhub](https://karirhub.kemnaker.go.id/) |
 | BUMN | Portal FHCI ketika program Rekrutmen Bersama BUMN diselenggarakan |
 
@@ -43,6 +44,12 @@ Daftar ini adalah **registry sumber**, bukan klaim bahwa semua program sedang di
 8. **PTN/PTKIN**: jalur nasional (SNBP/SNBT atau SPAN/UM-PTKIN) dan jalur mandiri masing-masing kampus. Portal nasional tidak mencakup seluruh jalur mandiri.
 9. **Beasiswa**: bantuan pendidikan bukan penerimaan mahasiswa. Seseorang bisa perlu mendaftar kampus dan beasiswa melalui dua proses terpisah.
 10. **Pelatihan/magang/kerja**: bukan otomatis hubungan kerja ASN atau pegawai tetap.
+
+## Cakupan sekolah kedinasan dan verifikasi tahun berjalan
+
+Pengumuman BKN untuk seleksi sekolah kedinasan 2026 menyebut sembilan kementerian/lembaga penyelenggara: Kementerian Keuangan (PKN STAN), Kementerian Dalam Negeri (IPDN), Kementerian Perhubungan, Kementerian Imigrasi dan Pemasyarakatan, Kementerian Hukum, BPS (Politeknik Statistika STIS), BIN (STIN), BSSN (Poltek SSN), dan BMKG (STMKG). Ini adalah daftar penyelenggara pada siklus 2026 yang menjadi baseline discovery, bukan jaminan bahwa semua sekolah membuka penerimaan setiap tahun. PKN STAN ditambahkan sebagai kanal terpisah. Untuk sekolah di bawah Kemenhub dan Kemenimipas, inventarisasi harus diteruskan hingga politeknik/akademi dan portal penerimaan spesifik.
+
+Referensi: [BKN — jadwal seleksi sekolah kedinasan 2026](https://www.bkn.go.id/kepala-bkn-pantau-jadwalnya-pendaftaran-seleksi-sekolah-kedinasan-tahun-2026-dimulai-18-agustus/), [SPMB PKN STAN](https://spmb.pknstan.ac.id/).
 
 ## Model data minimal untuk setiap pengumuman
 
