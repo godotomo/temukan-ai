@@ -16,12 +16,13 @@ Fondasi awal: mobile-web-first, API-first, dan Android Kotlin-ready.
 4. Buka `http://localhost:8000/docs`.
 5. Liveness: `/api/v1/health/live`; readiness: `/api/v1/health/ready`.
 
-Skema SQL dimuat otomatis hanya ketika PostgreSQL membuat data volume baru. Jika volume lama sudah ada dan ingin mengulang database development, setelah memastikan tidak ada data yang perlu disimpan jalankan `docker compose down -v`, lalu `docker compose up --build`.
+Skema awal dan migration Government Source Registry dimuat otomatis hanya ketika PostgreSQL membuat data volume baru. Pada database yang sudah ada, jalankan migration baru secara manual sesuai petunjuk di `docs/GOVERNMENT_SOURCE_REGISTRY.md`. Jika volume lama sudah ada dan ingin mengulang database development, setelah memastikan tidak ada data yang perlu disimpan jalankan `docker compose down -v`, lalu `docker compose up --build`.
 
 ## Endpoint awal
 - `GET /api/v1/health/live`
 - `GET /api/v1/health/ready`
 - `GET /api/v1/categories`
+- `GET /api/v1/government-sources` (katalog sumber, read-only)
 - `GET /api/v1/opportunities`
 - `POST /api/v1/problems`
 
@@ -40,4 +41,4 @@ uvicorn app.main:app --reload --port 8000
 Pastikan database telah dibuat dan `database/001_initial.sql` dijalankan.
 
 ## Status
-Starter ini belum production-ready dan belum mencakup authentication, admin workflow, AI/RAG, matching, integrasi sumber resmi, notifikasi, atau observability produksi.
+Starter ini belum production-ready dan belum mencakup authentication, admin workflow, AI/RAG, matching, integrasi sumber resmi yang aktif, scheduler/worker ingestion, notifikasi, atau observability produksi. Government Source Registry v1 hanya menyediakan katalog awal dan primitive fetch yang disabled-by-default.

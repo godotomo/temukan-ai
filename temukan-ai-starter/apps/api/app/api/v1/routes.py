@@ -4,6 +4,8 @@ from sqlalchemy import text
 from sqlalchemy.orm import Session
 from app.core.database import get_db
 from app.modules.schemas import CategoryRead, OpportunityRead, ProblemCreate, ProblemCreated
+from app.modules.government_sources.schemas import GovernmentSourceRead
+from app.modules.government_sources.service import list_sources
 
 router = APIRouter()
 
@@ -26,6 +28,17 @@ def list_categories(db: Session = Depends(get_db)):
         WHERE is_active = TRUE ORDER BY sort_order, name
     """)).mappings().all()
     return [dict(row) for row in rows]
+
+
+@router.get("/government-sources", response_model=list[GovernmentSourceRead], tags=["government-sources"])
+def get_government_sources(
+    category: str | None = Query(default=None, max_length=100),
+    limit: int = Query(default=50, ge=1, le=200),
+    offset: int = Query(default=0, ge=0),
+    db: Session = Depends(get_db),
+):
+    """Read-only source registry. Endpoint fetching is not exposed publicly."""
+    return list_sources(db, category=category, limit=limit, offset=offset)
 
 @router.get("/opportunities", response_model=list[OpportunityRead], tags=["opportunities"])
 def list_opportunities(
