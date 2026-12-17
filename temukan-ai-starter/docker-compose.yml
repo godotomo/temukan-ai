@@ -10,6 +10,7 @@ services:
       - postgres_data:/var/lib/postgresql/data
       - ./database/001_initial.sql:/docker-entrypoint-initdb.d/001_initial.sql:ro
       - ./database/migrations/002_government_source_registry.sql:/docker-entrypoint-initdb.d/002_government_source_registry.sql:ro
+      - ./database/migrations/003_government_source_registry_v2.sql:/docker-entrypoint-initdb.d/003_government_source_registry_v2.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-temukan_app} -d ${POSTGRES_DB:-temukan}"]
       interval: 5s
