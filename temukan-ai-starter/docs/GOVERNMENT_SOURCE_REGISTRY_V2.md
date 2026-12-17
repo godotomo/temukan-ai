@@ -68,3 +68,13 @@ Gunakan portal resmi seperti Domain.go.id, direktori kementerian/lembaga Indones
 ## Batas cakupan v2
 
 Ini adalah katalog kurasi awal, bukan inventaris lengkap seluruh kementerian, lembaga, 38 provinsi, 514 kabupaten/kota, kecamatan, dan desa. Tidak ada klaim bahwa seluruh URL telah diuji secara live atau tersedia API. Sumber daerah ditambahkan bertahap berdasarkan bukti resmi dan kebutuhan pengguna.
+
+
+## Bukti direktori dan sumber regional yang ditinjau
+
+- Domain.go.id menjelaskan bahwa domain .go.id dipakai instansi pemerintah dan .desa.id untuk pemerintah desa. Portal tersebut juga merujuk PM Komdigi Nomor 5 Tahun 2025. Ini mendukung penggunaan Domain.go.id sebagai sumber discovery, bukan sebagai izin crawling. Referensi: https://domain.go.id/ dan https://domain.go.id/kebijakan/berkas/pm-komdigi-no-5-tahun-2025.pdf
+- Galura Data Jawa Barat menyatakan sebagai portal data resmi Pemerintah Provinsi Jawa Barat dan menampilkan dataset dari perangkat daerah. Referensi: https://galura.jabarprov.go.id/
+- Portal BPJS Kesehatan menampilkan layanan JKN, informasi/pengaduan, fasilitas kesehatan, dan Mobile JKN. Referensi: https://www.bpjs-kesehatan.go.id/
+- BPJPH menampilkan saluran pengaduan resmi dan pusat bantuan. Referensi: https://bpjph.halal.go.id/hubungi
+
+Tautan SiHALAL dan BPJS Ketenagakerjaan dimasukkan sebagai kandidat rujukan portal; sebelum statusnya dinaikkan menjadi verified, lakukan pengecekan langsung terhadap halaman utama, pemilik domain, dan ketentuan akses.
