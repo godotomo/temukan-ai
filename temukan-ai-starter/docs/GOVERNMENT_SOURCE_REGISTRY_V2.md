@@ -79,3 +79,8 @@ Ini adalah katalog kurasi awal, bukan inventaris lengkap seluruh kementerian, le
 - BPJPH menampilkan saluran pengaduan resmi dan pusat bantuan. Referensi: https://bpjph.halal.go.id/hubungi
 
 Tautan SiHALAL dan BPJS Ketenagakerjaan dimasukkan sebagai kandidat rujukan portal; sebelum statusnya dinaikkan menjadi verified, lakukan pengecekan langsung terhadap halaman utama, pemilik domain, dan ketentuan akses.
+
+
+## Fokus tahap berikutnya: seluruh kementerian
+
+Untuk memastikan tidak ada kementerian yang terlewat, lihat master directory `data/ministries_v1.json` dan `docs/MINISTRY_SOURCE_REGISTRY.md`. Daftar ini berisi 49 kementerian (7 koordinator + 42 kementerian), memakai tautan portal dari Profil Kabinet Sekretariat Kabinet. Migration 004 membuat tabel master kementerian dan relasi ke portal program/layanan yang telah terdaftar. Jangan menyamakan tercatat di direktori dengan endpoint yang sudah diverifikasi atau diizinkan untuk crawling.
