@@ -6,6 +6,7 @@ Fondasi awal: mobile-web-first, API-first, dan Android Kotlin-ready.
 - `docs/PRD.md`: kebutuhan produk.
 - `docs/DATABASE_SPEC.md`: spesifikasi database.
 - `docs/GOVERNMENT_SOURCE_REGISTRY.md` dan `docs/GOVERNMENT_SOURCE_REGISTRY_V2.md`: tata kelola dan katalog sumber pemerintah.
+- `docs/MINISTRY_SOURCE_REGISTRY.md` dan `data/ministries_v1.json`: master registry 49 kementerian.
 - `data/government_sources_v2.json`: katalog gabungan sumber pemerintah v2.
 - `apps/api`: starter FastAPI.
 - `database/001_initial.sql`: skema PostgreSQL dan seed delapan kategori.
@@ -18,7 +19,7 @@ Fondasi awal: mobile-web-first, API-first, dan Android Kotlin-ready.
 4. Buka `http://localhost:8000/docs`.
 5. Liveness: `/api/v1/health/live`; readiness: `/api/v1/health/ready`.
 
-Skema awal dan migration Government Source Registry v1/v2 dimuat otomatis hanya ketika PostgreSQL membuat data volume baru. Pada database yang sudah ada, jalankan migration 002 dan 003 secara berurutan sesuai petunjuk di `docs/GOVERNMENT_SOURCE_REGISTRY_V2.md`. Jika volume lama sudah ada dan ingin mengulang database development, setelah memastikan tidak ada data yang perlu disimpan jalankan `docker compose down -v`, lalu `docker compose up --build`.
+Skema awal dan migration Government Source Registry v1/v2 dimuat otomatis hanya ketika PostgreSQL membuat data volume baru. Pada database yang sudah ada, jalankan migration 002, 003, dan 004 secara berurutan sesuai petunjuk di `docs/GOVERNMENT_SOURCE_REGISTRY_V2.md`. Jika volume lama sudah ada dan ingin mengulang database development, setelah memastikan tidak ada data yang perlu disimpan jalankan `docker compose down -v`, lalu `docker compose up --build`.
 
 ## Endpoint awal
 - `GET /api/v1/health/live`
