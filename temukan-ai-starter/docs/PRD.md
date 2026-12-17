@@ -161,7 +161,7 @@ Status kelayakan: `eligible`, `ineligible`, `unknown`, `needs_confirmation`. Sat
 
 ## 11. UX
 
-Desain mulai dari lebar 360 px. Bahasa Indonesia sederhana, percakapan realtime dengan persetujuan sebelum pemrosesan AI eksternal, tanpa menyimpan transkrip percakapan, status tidak hanya dibedakan dengan warna, target sentuh nyaman, navigasi keyboard, teks dapat diperbesar, dan halaman ringan untuk koneksi terbatas.
+Desain mulai dari lebar 360 px. Bahasa Indonesia sederhana, form singkat, draft dapat disimpan, status tidak hanya dibedakan dengan warna, target sentuh nyaman, navigasi keyboard, teks dapat diperbesar, dan halaman ringan untuk koneksi terbatas.
 
 ## 12. KPI pilot
 
