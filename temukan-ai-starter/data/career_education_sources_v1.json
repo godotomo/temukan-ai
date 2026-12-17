@@ -213,7 +213,7 @@
       "notes": "Kandidat kanal resmi. Verifikasi domain, pengelola, redirect, pengumuman terbaru, syarat penggunaan, dan izin pengambilan data sebelum ingestion. Status pendaftaran tidak boleh disimpulkan dari homepage."
     },
     {
-      "code": "PIP_DI KDASMEN",
+      "code": "PIP_DIKDASMEN",
       "name": "Program Indonesia Pintar",
       "url": "https://pip.kemendikdasmen.go.id/",
       "source_type": "school_education_support",
@@ -293,7 +293,7 @@
       "notes": "Kandidat kanal resmi. Verifikasi domain, pengelola, redirect, pengumuman terbaru, syarat penggunaan, dan izin pengambilan data sebelum ingestion. Status pendaftaran tidak boleh disimpulkan dari homepage."
     },
     {
-      "code": "SPAN_PT KIN",
+      "code": "SPAN_PTKIN",
       "name": "SPAN-PTKIN",
       "url": "https://span.ptkin.ac.id/",
       "source_type": "higher_education_admission",
@@ -309,7 +309,7 @@
       "notes": "Kandidat kanal resmi. Verifikasi domain, pengelola, redirect, pengumuman terbaru, syarat penggunaan, dan izin pengambilan data sebelum ingestion. Status pendaftaran tidak boleh disimpulkan dari homepage."
     },
     {
-      "code": "UM_PT KIN",
+      "code": "UM_PTKIN",
       "name": "UM-PTKIN",
       "url": "https://um.ptkin.ac.id/",
       "source_type": "higher_education_admission",
