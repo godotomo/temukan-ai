@@ -5,7 +5,7 @@ Branch implementasi: `feat/government-source-registry-v2`
 
 ## Ringkasan
 
-Registry v2 memperluas katalog awal 33 sumber dengan 41 entri tambahan (74 total entri dalam file JSON gabungan). Perluasan meliputi jaminan produk halal, jaminan sosial ketenagakerjaan, kesehatan, kementerian/lembaga lintas sektor, direktori domain pemerintah, dan sumber data Pemerintah Provinsi Jawa Barat serta Kabupaten Cianjur.
+Registry v2 memperluas katalog awal 33 sumber dengan 42 entri tambahan (75 total entri dalam file JSON gabungan). Perluasan meliputi jaminan produk halal, jaminan sosial ketenagakerjaan, kesehatan, kementerian/lembaga lintas sektor, direktori domain pemerintah, dan sumber data Pemerintah Provinsi Jawa Barat serta Kabupaten Cianjur.
 
 File:
 - `data/government_sources_v2.json`: katalog gabungan v2; v1 dipertahankan.
@@ -17,6 +17,7 @@ File:
 | Kode | Sumber | Portal | Kategori utama |
 |---|---|---|---|
 | BPJPH | Badan Penyelenggara Jaminan Produk Halal | https://bpjph.halal.go.id/ | Usaha, Bisnis |
+| JDIH_BPJPH | JDIH BPJPH | https://jdih.halal.go.id/ | Hukum, Usaha, Bisnis |
 | SIHALAL | Portal layanan SiHALAL | https://ptsp.halal.go.id/ | Usaha, Bisnis |
 | BPJSTK | BPJS Ketenagakerjaan | https://www.bpjsketenagakerjaan.go.id/ | Pekerjaan, Usaha, Keuangan |
 | KEMENKES | Kementerian Kesehatan | https://kemkes.go.id/ | Rumah |
