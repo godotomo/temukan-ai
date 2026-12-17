@@ -7,7 +7,7 @@ Fondasi awal: mobile-web-first, API-first, dan Android Kotlin-ready.
 - `docs/DATABASE_SPEC.md`: spesifikasi database.
 - `docs/GOVERNMENT_SOURCE_REGISTRY.md` dan `docs/GOVERNMENT_SOURCE_REGISTRY_V2.md`: tata kelola dan katalog sumber pemerintah.
 - `docs/MINISTRY_SOURCE_REGISTRY.md` dan `data/ministries_v1.json`: master registry 49 kementerian.
-- `docs/CAREER_EDUCATION_OPPORTUNITY_REGISTRY.md` dan `data/career_education_sources_v1.json`: registry 41 kanal pendidikan, kedinasan, beasiswa, pelatihan, magang, ASN, TNI, Polri, dan BUMN.
+- `docs/CAREER_EDUCATION_OPPORTUNITY_REGISTRY.md` dan `data/career_education_sources_v1.json`: registry 42 kanal pendidikan, kedinasan, beasiswa, pelatihan, magang, ASN, TNI, Polri, dan BUMN.
 - `database/migrations/005_career_education_opportunity_registry.sql`: tabel kanal sumber dan pengumuman peluang.
 - `data/government_sources_v2.json`: katalog gabungan sumber pemerintah v2.
 - `apps/api`: starter FastAPI.
