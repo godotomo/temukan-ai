@@ -86,3 +86,6 @@ Jika variabel tidak tersedia di shell host, gunakan nilai yang sama dengan `.env
 - Belum ada scheduler, worker queue, retry policy, per-host rate limiter, dan dashboard review.
 - Belum ada integration test terhadap PostgreSQL yang berjalan.
 - Endpoint katalog bersifat read-only dan belum dilindungi RBAC; jangan membuka administrasi sumber ke publik.
+
+
+> **Pembaruan katalog:** dokumen ini menjelaskan desain dan baseline Registry v1 (33 sumber). Untuk katalog gabungan terbaru, gunakan `data/government_sources_v2.json` dan `docs/GOVERNMENT_SOURCE_REGISTRY_V2.md` (75 entri kandidat) serta migration `003_government_source_registry_v2.sql`. V1 dipertahankan sebagai catatan historis; endpoint baru tetap disabled-by-default dan memerlukan review izin/verifikasi.

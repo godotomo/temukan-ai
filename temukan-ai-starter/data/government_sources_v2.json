@@ -1,0 +1,1110 @@
+{
+  "catalog_version": "2.0.0",
+  "created_at": "2026-12-17",
+  "description": "Expanded curated national and regional government source registry. Entries are candidates for review; endpoint access remains disabled until permission and technical review.",
+  "default_policy": {
+    "endpoint_enabled": false,
+    "permission_status": "pending",
+    "verification_status": "pending",
+    "authority_level": "A",
+    "note": "Authority classification identifies the intended official source class; it does not imply that every page is current, verified, or crawlable."
+  },
+  "categories": [
+    "usaha",
+    "pendidikan",
+    "pekerjaan",
+    "hukum",
+    "bisnis",
+    "pertanian",
+    "rumah",
+    "pengelolaan-keuangan"
+  ],
+  "sources": [
+    {
+      "code": "OSS",
+      "name": "Sistem OSS",
+      "organization": "Kementerian Investasi dan Hilirisasi/BKPM",
+      "url": "https://oss.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Perizinan berusaha berbasis risiko dan NIB."
+    },
+    {
+      "code": "KUR_EKON",
+      "name": "Kredit Usaha Rakyat",
+      "organization": "Kementerian Koordinator Bidang Perekonomian",
+      "url": "https://kur.ekon.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi kebijakan dan skema KUR."
+    },
+    {
+      "code": "SDI",
+      "name": "Satu Data Indonesia",
+      "organization": "Kementerian PPN/Bappenas",
+      "url": "https://data.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "open_dataset",
+      "frequency": "weekly",
+      "notes": "Katalog data terbuka pemerintah pusat dan daerah."
+    },
+    {
+      "code": "BPS",
+      "name": "Badan Pusat Statistik",
+      "organization": "Badan Pusat Statistik",
+      "url": "https://www.bps.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "bisnis",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "open_dataset",
+      "frequency": "monthly",
+      "notes": "Statistik resmi sosial, ekonomi, tenaga kerja, dan wilayah."
+    },
+    {
+      "code": "KEMNAKER_SKILLHUB",
+      "name": "Kemnaker Skillhub",
+      "organization": "Kementerian Ketenagakerjaan",
+      "url": "https://skillhub.kemnaker.go.id/",
+      "categories": [
+        "pendidikan",
+        "pekerjaan",
+        "usaha"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi pelatihan vokasi."
+    },
+    {
+      "code": "KEMNAKER_KARIRHUB",
+      "name": "Kemnaker Karirhub",
+      "organization": "Kementerian Ketenagakerjaan",
+      "url": "https://karirhub.kemnaker.go.id/",
+      "categories": [
+        "pekerjaan"
+      ],
+      "access_method": "public_web",
+      "frequency": "daily",
+      "notes": "Informasi lowongan dan layanan karier."
+    },
+    {
+      "code": "PIP_DIKDASMEN",
+      "name": "Program Indonesia Pintar",
+      "organization": "Kementerian Pendidikan Dasar dan Menengah",
+      "url": "https://pip.kemendikdasmen.go.id/",
+      "categories": [
+        "pendidikan",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi program bantuan pendidikan. Jangan mengambil data pribadi peserta."
+    },
+    {
+      "code": "KIP_KULIAH",
+      "name": "KIP Kuliah",
+      "organization": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "url": "https://kip-kuliah.kemdiktisaintek.go.id/",
+      "categories": [
+        "pendidikan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi bantuan pendidikan tinggi."
+    },
+    {
+      "code": "BEASISWA_KMD",
+      "name": "Beasiswa Kemdiktisaintek",
+      "organization": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "url": "https://beasiswa.kemdiktisaintek.go.id/",
+      "categories": [
+        "pendidikan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi program beasiswa pendidikan tinggi."
+    },
+    {
+      "code": "PDDIKTI",
+      "name": "Pangkalan Data Pendidikan Tinggi",
+      "organization": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "url": "https://pddikti.kemdiktisaintek.go.id/",
+      "categories": [
+        "pendidikan",
+        "pekerjaan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Referensi institusi dan data pendidikan tinggi."
+    },
+    {
+      "code": "BPHN",
+      "name": "Badan Pembinaan Hukum Nasional",
+      "organization": "Kementerian Hukum",
+      "url": "https://bphn.go.id/",
+      "categories": [
+        "hukum"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi bantuan hukum dan organisasi bantuan hukum."
+    },
+    {
+      "code": "JDIHN",
+      "name": "Jaringan Dokumentasi dan Informasi Hukum Nasional",
+      "organization": "Kementerian Hukum",
+      "url": "https://jdihn.go.id/",
+      "categories": [
+        "hukum",
+        "bisnis",
+        "usaha"
+      ],
+      "access_method": "open_dataset",
+      "frequency": "weekly",
+      "notes": "Dokumentasi dan informasi hukum."
+    },
+    {
+      "code": "PERATURAN",
+      "name": "Portal Peraturan Perundang-undangan",
+      "organization": "Direktorat Jenderal Peraturan Perundang-undangan",
+      "url": "https://peraturan.go.id/",
+      "categories": [
+        "hukum",
+        "bisnis",
+        "usaha"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Referensi peraturan perundang-undangan."
+    },
+    {
+      "code": "KEMTAN",
+      "name": "Kementerian Pertanian",
+      "organization": "Kementerian Pertanian",
+      "url": "https://pertanian.go.id/",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Program, kebijakan, dan informasi sektor pertanian."
+    },
+    {
+      "code": "CYBEX",
+      "name": "Cyber Extension Pertanian",
+      "organization": "Kementerian Pertanian",
+      "url": "https://cybex.pertanian.go.id/",
+      "categories": [
+        "pertanian"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Materi penyuluhan dan teknologi pertanian."
+    },
+    {
+      "code": "BMKG",
+      "name": "Badan Meteorologi Klimatologi dan Geofisika",
+      "organization": "BMKG",
+      "url": "https://www.bmkg.go.id/",
+      "categories": [
+        "pertanian",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "daily",
+      "notes": "Informasi cuaca dan iklim; integrasikan API hanya sesuai ketentuan BMKG."
+    },
+    {
+      "code": "BAPANAS",
+      "name": "Badan Pangan Nasional",
+      "organization": "Badan Pangan Nasional",
+      "url": "https://badanpangan.go.id/",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "bisnis",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi kebijakan dan kondisi pangan."
+    },
+    {
+      "code": "KARANTINA",
+      "name": "Badan Karantina Indonesia",
+      "organization": "Badan Karantina Indonesia",
+      "url": "https://karantinaindonesia.go.id/",
+      "categories": [
+        "pertanian",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Persyaratan karantina komoditas."
+    },
+    {
+      "code": "LKPP_DATA",
+      "name": "Satu Data Pengadaan LKPP",
+      "organization": "Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah",
+      "url": "https://data.lkpp.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "open_dataset",
+      "frequency": "weekly",
+      "notes": "Dataset pengadaan pemerintah; cek dokumentasi API CKAN."
+    },
+    {
+      "code": "INAPROC",
+      "name": "INAPROC",
+      "organization": "Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah",
+      "url": "https://inaproc.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "daily",
+      "notes": "Ekosistem pengadaan barang/jasa pemerintah."
+    },
+    {
+      "code": "SIRUP",
+      "name": "SiRUP LKPP",
+      "organization": "Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah",
+      "url": "https://sirup.inaproc.id/sirup/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "daily",
+      "notes": "Rencana umum pengadaan; identifikasi peluang paket dan jadwal."
+    },
+    {
+      "code": "KATALOG_INAPROC",
+      "name": "Katalog Elektronik INAPROC",
+      "organization": "Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah",
+      "url": "https://katalog.inaproc.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Katalog produk untuk pengadaan pemerintah."
+    },
+    {
+      "code": "RUMAH_GO_ID",
+      "name": "Ekosistem Digital Perumahan Nasional",
+      "organization": "Kementerian Perumahan dan Kawasan Permukiman",
+      "url": "https://rumah.go.id/",
+      "categories": [
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi dan pencarian perumahan."
+    },
+    {
+      "code": "TAPERA",
+      "name": "BP Tapera",
+      "organization": "Badan Pengelola Tabungan Perumahan Rakyat",
+      "url": "https://www.tapera.go.id/",
+      "categories": [
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi program dan kebijakan pembiayaan perumahan."
+    },
+    {
+      "code": "OJK",
+      "name": "Otoritas Jasa Keuangan",
+      "organization": "Otoritas Jasa Keuangan",
+      "url": "https://www.ojk.go.id/",
+      "categories": [
+        "pengelolaan-keuangan",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Regulasi, edukasi, dan perlindungan konsumen jasa keuangan."
+    },
+    {
+      "code": "SIKAPIUANGMU",
+      "name": "Sikapi Uangmu OJK",
+      "organization": "Otoritas Jasa Keuangan",
+      "url": "https://sikapiuangmu.ojk.go.id/",
+      "categories": [
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Literasi dan edukasi keuangan."
+    },
+    {
+      "code": "BI",
+      "name": "Bank Indonesia",
+      "organization": "Bank Indonesia",
+      "url": "https://www.bi.go.id/",
+      "categories": [
+        "pengelolaan-keuangan",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi sistem pembayaran dan kebijakan Bank Indonesia."
+    },
+    {
+      "code": "BPJSKES",
+      "name": "BPJS Kesehatan",
+      "organization": "BPJS Kesehatan",
+      "url": "https://www.bpjs-kesehatan.go.id/",
+      "categories": [
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi program JKN dan layanan peserta."
+    },
+    {
+      "code": "PERLINSOS",
+      "name": "Portal Perlinsos",
+      "organization": "Kementerian Sosial",
+      "url": "https://perlinsos.kemensos.go.id/",
+      "categories": [
+        "pengelolaan-keuangan",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi program perlindungan sosial; bukan sumber data penerima untuk scraping."
+    },
+    {
+      "code": "CEKBANSOS",
+      "name": "Cek Bansos",
+      "organization": "Kementerian Sosial",
+      "url": "https://cekbansos.kemensos.go.id/",
+      "categories": [
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "manual",
+      "frequency": "monthly",
+      "notes": "Kanal pengecekan individual. Jangan scrape data penerima atau meminta NIK untuk pencarian umum."
+    },
+    {
+      "code": "LAPOR",
+      "name": "SP4N-LAPOR!",
+      "organization": "Kementerian PANRB dan pengelola terkait",
+      "url": "https://www.lapor.go.id/",
+      "categories": [
+        "hukum",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Kanal pengaduan pelayanan publik."
+    },
+    {
+      "code": "JABAR_DATA",
+      "name": "Satu Data Jawa Barat",
+      "organization": "Pemerintah Provinsi Jawa Barat",
+      "url": "https://opendata.jabarprov.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "open_dataset",
+      "frequency": "weekly",
+      "notes": "Dataset pemerintah Provinsi Jawa Barat; validasi endpoint portal sebelum sinkronisasi."
+    },
+    {
+      "code": "PEMKOT_BANJAR",
+      "name": "Pemerintah Kota Banjar",
+      "organization": "Pemerintah Kota Banjar",
+      "url": "https://banjarkota.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "pertanian",
+        "rumah",
+        "hukum"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Pengumuman dan program pemerintah daerah."
+    },
+    {
+      "code": "BPJPH",
+      "name": "Badan Penyelenggara Jaminan Produk Halal",
+      "organization": "Badan Penyelenggara Jaminan Produk Halal",
+      "domain": "halal.go.id",
+      "url": "https://bpjph.halal.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Layanan dan kebijakan jaminan produk halal; periksa persyaratan dan periode program pada sumber primer."
+    },
+    {
+      "code": "SIHALAL",
+      "name": "Portal SiHALAL",
+      "organization": "Badan Penyelenggara Jaminan Produk Halal",
+      "domain": "halal.go.id",
+      "url": "https://ptsp.halal.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "manual",
+      "frequency": "weekly",
+      "notes": "Portal layanan pengajuan sertifikasi halal. Arahkan pengguna ke portal; jangan mengotomasi login atau mengirim data pemohon."
+    },
+    {
+      "code": "BPJSTK",
+      "name": "BPJS Ketenagakerjaan",
+      "organization": "BPJS Ketenagakerjaan",
+      "domain": "bpjsketenagakerjaan.go.id",
+      "url": "https://www.bpjsketenagakerjaan.go.id/",
+      "categories": [
+        "pekerjaan",
+        "usaha",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi program jaminan sosial ketenagakerjaan, kepesertaan, manfaat, dan kanal layanan."
+    },
+    {
+      "code": "KEMENKES",
+      "name": "Kementerian Kesehatan",
+      "organization": "Kementerian Kesehatan",
+      "domain": "kemkes.go.id",
+      "url": "https://kemkes.go.id/",
+      "categories": [
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Kebijakan, program, dan layanan sektor kesehatan."
+    },
+    {
+      "code": "SATUSEHAT",
+      "name": "SATUSEHAT",
+      "organization": "Kementerian Kesehatan",
+      "domain": "kemkes.go.id",
+      "url": "https://satusehat.kemkes.go.id/",
+      "categories": [
+        "rumah"
+      ],
+      "access_method": "manual",
+      "frequency": "monthly",
+      "notes": "Portal layanan kesehatan digital. Jangan meminta kredensial atau mengakses rekam medis pengguna."
+    },
+    {
+      "code": "KEMENAG",
+      "name": "Kementerian Agama",
+      "organization": "Kementerian Agama",
+      "domain": "kemenag.go.id",
+      "url": "https://kemenag.go.id/",
+      "categories": [
+        "pendidikan",
+        "usaha"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Program pendidikan keagamaan, layanan keagamaan, dan kebijakan terkait."
+    },
+    {
+      "code": "KEMENKOP",
+      "name": "Kementerian Koperasi",
+      "organization": "Kementerian Koperasi",
+      "domain": "kop.go.id",
+      "url": "https://kop.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Kebijakan, program, dan pendampingan koperasi."
+    },
+    {
+      "code": "KEMENUMKM",
+      "name": "Kementerian Usaha Mikro, Kecil, dan Menengah",
+      "organization": "Kementerian UMKM",
+      "domain": "umkm.go.id",
+      "url": "https://umkm.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Program pemberdayaan, pembinaan, dan informasi UMKM."
+    },
+    {
+      "code": "KEMENPERIN",
+      "name": "Kementerian Perindustrian",
+      "organization": "Kementerian Perindustrian",
+      "domain": "kemenperin.go.id",
+      "url": "https://kemenperin.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pekerjaan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi pembinaan industri, standardisasi, dan program industri."
+    },
+    {
+      "code": "KKP",
+      "name": "Kementerian Kelautan dan Perikanan",
+      "organization": "Kementerian Kelautan dan Perikanan",
+      "domain": "kkp.go.id",
+      "url": "https://kkp.go.id/",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Program budidaya, perikanan, kelautan, dan layanan sektor KKP."
+    },
+    {
+      "code": "KEHUTANAN",
+      "name": "Kementerian Kehutanan",
+      "organization": "Kementerian Kehutanan",
+      "domain": "kehutanan.go.id",
+      "url": "https://kehutanan.go.id/",
+      "categories": [
+        "pertanian",
+        "usaha"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Program kehutanan, perhutanan sosial, dan informasi sektor kehutanan."
+    },
+    {
+      "code": "KLH",
+      "name": "Kementerian Lingkungan Hidup",
+      "organization": "Kementerian Lingkungan Hidup",
+      "domain": "kemenlh.go.id",
+      "url": "https://kemenlh.go.id/",
+      "categories": [
+        "usaha",
+        "pertanian",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Kebijakan lingkungan, persampahan, dan program lingkungan hidup."
+    },
+    {
+      "code": "KEMENDESA",
+      "name": "Kementerian Desa dan Pembangunan Daerah Tertinggal",
+      "organization": "Kementerian Desa",
+      "domain": "kemendesa.go.id",
+      "url": "https://kemendesa.go.id/",
+      "categories": [
+        "usaha",
+        "pertanian",
+        "pendidikan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Program pembangunan desa, pemberdayaan ekonomi desa, dan informasi daerah tertinggal."
+    },
+    {
+      "code": "TRANSMIGRASI",
+      "name": "Kementerian Transmigrasi",
+      "organization": "Kementerian Transmigrasi",
+      "domain": "transmigrasi.go.id",
+      "url": "https://www.transmigrasi.go.id/",
+      "categories": [
+        "pekerjaan",
+        "usaha",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi kebijakan dan program transmigrasi; cek persyaratan pada pengumuman resmi."
+    },
+    {
+      "code": "KEMENHUB",
+      "name": "Kementerian Perhubungan",
+      "organization": "Kementerian Perhubungan",
+      "domain": "kemenhub.go.id",
+      "url": "https://kemenhub.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pekerjaan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Regulasi, layanan, dan program transportasi."
+    },
+    {
+      "code": "KOMDIGI",
+      "name": "Kementerian Komunikasi dan Digital",
+      "organization": "Kementerian Komunikasi dan Digital",
+      "domain": "komdigi.go.id",
+      "url": "https://www.komdigi.go.id/",
+      "categories": [
+        "pendidikan",
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Program literasi digital, layanan komunikasi, dan kebijakan ruang digital."
+    },
+    {
+      "code": "KEMENKEU",
+      "name": "Kementerian Keuangan",
+      "organization": "Kementerian Keuangan",
+      "domain": "kemenkeu.go.id",
+      "url": "https://www.kemenkeu.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi kebijakan fiskal, APBN, perpajakan, dan layanan keuangan negara."
+    },
+    {
+      "code": "DJP",
+      "name": "Direktorat Jenderal Pajak",
+      "organization": "Kementerian Keuangan",
+      "domain": "pajak.go.id",
+      "url": "https://www.pajak.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi administrasi dan edukasi perpajakan. Akses akun pajak tetap dilakukan pengguna pada kanal resmi."
+    },
+    {
+      "code": "BAPPENAS",
+      "name": "Kementerian PPN/Bappenas",
+      "organization": "Kementerian PPN/Bappenas",
+      "domain": "bappenas.go.id",
+      "url": "https://www.bappenas.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "pertanian",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Perencanaan pembangunan nasional dan kebijakan pembangunan."
+    },
+    {
+      "code": "ESDM",
+      "name": "Kementerian Energi dan Sumber Daya Mineral",
+      "organization": "Kementerian ESDM",
+      "domain": "esdm.go.id",
+      "url": "https://www.esdm.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi energi, sumber daya mineral, dan program terkait."
+    },
+    {
+      "code": "KEMLU",
+      "name": "Kementerian Luar Negeri",
+      "organization": "Kementerian Luar Negeri",
+      "domain": "kemlu.go.id",
+      "url": "https://kemlu.go.id/",
+      "categories": [
+        "pekerjaan",
+        "pendidikan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi layanan konsuler, perlindungan WNI, dan peluang kerja sama luar negeri."
+    },
+    {
+      "code": "BKN",
+      "name": "Badan Kepegawaian Negara",
+      "organization": "Badan Kepegawaian Negara",
+      "domain": "bkn.go.id",
+      "url": "https://www.bkn.go.id/",
+      "categories": [
+        "pekerjaan",
+        "pendidikan"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi kebijakan ASN dan seleksi aparatur sipil negara."
+    },
+    {
+      "code": "BNPB",
+      "name": "Badan Nasional Penanggulangan Bencana",
+      "organization": "BNPB",
+      "domain": "bnpb.go.id",
+      "url": "https://www.bnpb.go.id/",
+      "categories": [
+        "rumah",
+        "pertanian"
+      ],
+      "access_method": "public_web",
+      "frequency": "daily",
+      "notes": "Informasi risiko, kesiapsiagaan, dan penanggulangan bencana."
+    },
+    {
+      "code": "BRIN",
+      "name": "Badan Riset dan Inovasi Nasional",
+      "organization": "BRIN",
+      "domain": "brin.go.id",
+      "url": "https://brin.go.id/",
+      "categories": [
+        "pendidikan",
+        "usaha",
+        "pertanian"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi riset, inovasi, pendanaan, dan kolaborasi penelitian."
+    },
+    {
+      "code": "OMBUDSMAN",
+      "name": "Ombudsman Republik Indonesia",
+      "organization": "Ombudsman RI",
+      "domain": "ombudsman.go.id",
+      "url": "https://ombudsman.go.id/",
+      "categories": [
+        "hukum",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi pengawasan pelayanan publik dan tata cara pengaduan."
+    },
+    {
+      "code": "KOMNASHAM",
+      "name": "Komisi Nasional Hak Asasi Manusia",
+      "organization": "Komnas HAM",
+      "domain": "komnasham.go.id",
+      "url": "https://www.komnasham.go.id/",
+      "categories": [
+        "hukum"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi hak asasi manusia dan kanal pengaduan resmi."
+    },
+    {
+      "code": "BSSN",
+      "name": "Badan Siber dan Sandi Negara",
+      "organization": "BSSN",
+      "domain": "bssn.go.id",
+      "url": "https://bssn.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pendidikan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi keamanan siber dan literasi keamanan digital."
+    },
+    {
+      "code": "ANRI",
+      "name": "Arsip Nasional Republik Indonesia",
+      "organization": "ANRI",
+      "domain": "anri.go.id",
+      "url": "https://anri.go.id/",
+      "categories": [
+        "hukum",
+        "pendidikan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Layanan dan referensi arsip nasional."
+    },
+    {
+      "code": "PERPUSNAS",
+      "name": "Perpustakaan Nasional Republik Indonesia",
+      "organization": "Perpusnas",
+      "domain": "perpusnas.go.id",
+      "url": "https://perpusnas.go.id/",
+      "categories": [
+        "pendidikan",
+        "pekerjaan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Layanan perpustakaan, literasi, dan sumber belajar."
+    },
+    {
+      "code": "BPOM",
+      "name": "Badan Pengawas Obat dan Makanan",
+      "organization": "BPOM",
+      "domain": "pom.go.id",
+      "url": "https://www.pom.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi regulasi dan layanan pengawasan obat serta makanan; relevan untuk usaha pangan/produk."
+    },
+    {
+      "code": "KPU",
+      "name": "Komisi Pemilihan Umum",
+      "organization": "KPU",
+      "domain": "kpu.go.id",
+      "url": "https://www.kpu.go.id/",
+      "categories": [
+        "hukum"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi kelembagaan dan layanan informasi kepemiluan."
+    },
+    {
+      "code": "DUKCAPIL",
+      "name": "Direktorat Jenderal Dukcapil",
+      "organization": "Kementerian Dalam Negeri",
+      "domain": "kemendagri.go.id",
+      "url": "https://dukcapil.kemendagri.go.id/",
+      "categories": [
+        "rumah",
+        "hukum"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi administrasi kependudukan. Jangan mengumpulkan NIK untuk pencarian peluang umum."
+    },
+    {
+      "code": "PPATK",
+      "name": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
+      "organization": "PPATK",
+      "domain": "ppatk.go.id",
+      "url": "https://www.ppatk.go.id/",
+      "categories": [
+        "pengelolaan-keuangan",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Edukasi dan informasi pencegahan tindak pidana pencucian uang."
+    },
+    {
+      "code": "KPPU",
+      "name": "Komisi Pengawas Persaingan Usaha",
+      "organization": "KPPU",
+      "domain": "kppu.go.id",
+      "url": "https://kppu.go.id/",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi persaingan usaha dan advokasi kebijakan persaingan."
+    },
+    {
+      "code": "LPS",
+      "name": "Lembaga Penjamin Simpanan",
+      "organization": "LPS",
+      "domain": "lps.go.id",
+      "url": "https://lps.go.id/",
+      "categories": [
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Informasi penjaminan simpanan dan resolusi bank."
+    },
+    {
+      "code": "DOMAIN_GO_ID",
+      "name": "Domain.go.id — Direktori Domain Instansi",
+      "organization": "Kementerian Komunikasi dan Digital",
+      "domain": "domain.go.id",
+      "url": "https://domain.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "hukum",
+        "bisnis",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "manual",
+      "frequency": "monthly",
+      "notes": "Referensi tata kelola dan pencarian domain .go.id/.desa.id. Gunakan sebagai discovery seed; setiap situs turunan harus diverifikasi lagi."
+    },
+    {
+      "code": "INDONESIA_KL",
+      "name": "Direktori Kementerian dan Lembaga",
+      "organization": "Portal Indonesia.go.id",
+      "domain": "indonesia.go.id",
+      "url": "https://indonesia.go.id/profile/kementerian-lembaga",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "hukum",
+        "bisnis",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "manual",
+      "frequency": "monthly",
+      "notes": "Direktori penemuan situs kementerian/lembaga; tautan hasil direktori perlu diverifikasi ke instansi pemilik."
+    },
+    {
+      "code": "JABAR_GALURA",
+      "name": "Galura Data Jawa Barat",
+      "organization": "Pemerintah Provinsi Jawa Barat",
+      "domain": "data.jabarprov.go.id",
+      "url": "https://data.jabarprov.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "open_dataset",
+      "frequency": "weekly",
+      "notes": "Portal Ekosistem Data Jabar; menautkan Galura (data terbuka), Sadata (internal perangkat daerah), dan Sapeta (geospasial). Verifikasi dataset dan ketentuan pemanfaatan sebelum integrasi."
+    },
+    {
+      "code": "JABAR_PORTAL",
+      "name": "Portal Pemerintah Provinsi Jawa Barat",
+      "organization": "Pemerintah Provinsi Jawa Barat",
+      "domain": "jabarprov.go.id",
+      "url": "https://jabarprov.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "hukum",
+        "bisnis",
+        "pertanian",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Informasi program, layanan, dan pengumuman Pemerintah Provinsi Jawa Barat."
+    },
+    {
+      "code": "CIANJUR_KAB",
+      "name": "Pemerintah Kabupaten Cianjur",
+      "organization": "Pemerintah Kabupaten Cianjur",
+      "domain": "cianjurkab.go.id",
+      "url": "https://cianjurkab.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "hukum",
+        "bisnis",
+        "pertanian",
+        "rumah"
+      ],
+      "access_method": "public_web",
+      "frequency": "weekly",
+      "notes": "Portal pemerintah kabupaten untuk pengumuman dan program daerah; validasi tautan dinas dan unit pelaksana."
+    },
+    {
+      "code": "BPS_CIANJUR",
+      "name": "BPS Kabupaten Cianjur",
+      "organization": "Badan Pusat Statistik",
+      "domain": "cianjurkab.bps.go.id",
+      "url": "https://cianjurkab.bps.go.id/",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "bisnis",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "access_method": "open_dataset",
+      "frequency": "monthly",
+      "notes": "Statistik resmi Kabupaten Cianjur untuk konteks wilayah dan perencanaan; bukan dasar tunggal kelayakan program."
+    },
+    {
+      "code": "JDIH_BPJPH",
+      "name": "JDIH BPJPH",
+      "organization": "Badan Penyelenggara Jaminan Produk Halal",
+      "domain": "halal.go.id",
+      "url": "https://jdih.halal.go.id/",
+      "categories": [
+        "hukum",
+        "usaha",
+        "bisnis"
+      ],
+      "access_method": "public_web",
+      "frequency": "monthly",
+      "notes": "Dokumentasi dan informasi hukum resmi BPJPH; verifikasi status berlaku setiap dokumen sebelum digunakan."
+    }
+  ],
+  "source_count": 75,
+  "added_in_v2": 42,
+  "discovery_policy": {
+    "official_directory_sources": [
+      "https://domain.go.id/",
+      "https://indonesia.go.id/profile/kementerian-lembaga",
+      "https://data.go.id/"
+    ],
+    "rule": "Directories are discovery aids, not proof of current ownership or permission. Re-verify each target domain and endpoint."
+  }
+}
