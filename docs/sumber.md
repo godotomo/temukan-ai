@@ -354,3 +354,11 @@ Untuk cakupan nasional, sumber provinsi, kabupaten/kota, kecamatan, dan desa har
 ### Status dan pengamanan
 
 Katalog gabungan v2 berisi 74 entri kandidat (33 entri awal + 41 entri tambahan). Semua endpoint tambahan tetap nonaktif dan berstatus izin/verifikasi pending, kecuali kanal manual yang tidak di-fetch. Tidak boleh mengakses data peserta BPJS, rekam medis SATUSEHAT, data penerima bansos, NIK, atau akun individual.
+
+
+### Tambahan rujukan BPJPH dan pembaruan data Jawa Barat
+
+- [BPJPH](https://bpjph.halal.go.id/) adalah portal resmi Badan Penyelenggara Jaminan Produk Halal.
+- [SiHALAL](https://ptsp.halal.go.id/) merupakan portal layanan pengajuan sertifikasi halal; pengguna diarahkan untuk mengisi dan mengirim permohonan sendiri.
+- [JDIH BPJPH](https://jdih.halal.go.id/) memuat dokumentasi hukum BPJPH. Status berlaku dan perubahan setiap peraturan harus dicek sebelum menjadi dasar rekomendasi.
+- [Ekosistem Data Jabar](https://data.jabarprov.go.id/) menghubungkan Galura (data terbuka), Sadata (pengelolaan data perangkat daerah), dan Sapeta (data geospasial). Jangan menganggap seluruh portal memiliki akses API publik yang sama.
