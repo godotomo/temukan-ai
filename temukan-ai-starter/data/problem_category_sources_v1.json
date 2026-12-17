@@ -1,0 +1,2056 @@
+{
+  "registry_version": "1.0.0",
+  "as_of": "2026-12-17",
+  "title": "TEMUKAN AI Official Problem Category Source Registry",
+  "scope": "Sumber resmi nasional dipetakan ke delapan kategori masalah; registry ini adalah seed awal dan belum mengklaim seluruh layanan pusat/daerah telah ditemukan.",
+  "categories": [
+    {
+      "slug": "usaha",
+      "name": "Usaha",
+      "problem_examples": [
+        "Memulai usaha dan memilih KBLI",
+        "Mengurus NIB, izin dan sertifikasi",
+        "Mendapat modal, pendampingan, pasar dan pengadaan",
+        "Legalitas produk, halal, BPOM dan merek"
+      ],
+      "source_codes": [
+        "OSS",
+        "KEMENUMKM",
+        "KEMENKOP",
+        "SMESCO",
+        "PLUT",
+        "KUR",
+        "LPDB",
+        "BPJPH",
+        "SIHALAL",
+        "BPOM",
+        "CEK_BPOM",
+        "DJKI",
+        "PDKI",
+        "INAEXPORT",
+        "INATRADE",
+        "LKPP_EKATALOG",
+        "BSN",
+        "HALAL_REG",
+        "KEMNAKER",
+        "SKILLHUB",
+        "JDIHN",
+        "PERATURAN",
+        "LAPOR",
+        "ATR_BPN",
+        "SENTUHTANAHKU",
+        "PUPR",
+        "SIMBG",
+        "BMKG",
+        "KEMENTAN",
+        "BAPANAS",
+        "KKP",
+        "DJP",
+        "CORETAX",
+        "OJK",
+        "BPS",
+        "DATAGO",
+        "KEMENAG",
+        "KEMENPERIN"
+      ]
+    },
+    {
+      "slug": "pendidikan",
+      "name": "Pendidikan",
+      "problem_examples": [
+        "Mencari sekolah/kampus dan jalur masuk",
+        "Beasiswa, KIP, bantuan sekolah",
+        "Pendidikan vokasi, kedinasan dan pelatihan",
+        "Akreditasi, validasi kampus dan materi belajar"
+      ],
+      "source_codes": [
+        "SNPMB",
+        "KIPK",
+        "PIP",
+        "LPDP",
+        "BIB",
+        "PDDIKTI",
+        "BANPT",
+        "SPMB_PT_KIN",
+        "UMPTKIN",
+        "KEMENDIKDASMEN",
+        "KEMDIKTISAINTEK",
+        "RUMAH_PENDIDIKAN",
+        "KAMPUS_MERDEKA",
+        "BSE",
+        "BKN",
+        "DIKDIN",
+        "MAGANGHUB",
+        "SKILLHUB",
+        "TNI",
+        "POLRI",
+        "LAPOR",
+        "KPAI",
+        "CYBEX",
+        "KEMENSOS",
+        "BPS",
+        "DATAGO",
+        "DUKCAPIL",
+        "KEMENAG",
+        "KEMENPERIN"
+      ]
+    },
+    {
+      "slug": "pekerjaan",
+      "name": "Pekerjaan",
+      "problem_examples": [
+        "Mencari kerja dan magang",
+        "CPNS, PPPK, ASN, TNI dan Polri",
+        "Pelatihan, sertifikasi dan peningkatan kompetensi",
+        "Hak pekerja dan jaminan sosial ketenagakerjaan"
+      ],
+      "source_codes": [
+        "PDDIKTI",
+        "KEMDIKTISAINTEK",
+        "KAMPUS_MERDEKA",
+        "BKN",
+        "SSCASN",
+        "DIKDIN",
+        "KEMNAKER",
+        "KARIRHUB",
+        "MAGANGHUB",
+        "SKILLHUB",
+        "SIAPKERJA",
+        "JMO",
+        "KEMENPANRB",
+        "TNI",
+        "POLRI",
+        "LAPOR",
+        "BPJSKES",
+        "BPS",
+        "DATAGO",
+        "DUKCAPIL",
+        "BPJSKET",
+        "KEMENPERIN"
+      ]
+    },
+    {
+      "slug": "hukum",
+      "name": "Hukum",
+      "problem_examples": [
+        "Mencari bantuan hukum gratis",
+        "Memahami peraturan dan putusan",
+        "Pengaduan pelayanan publik/maladministrasi",
+        "Perlindungan HAM, perempuan dan anak"
+      ],
+      "source_codes": [
+        "BPHN",
+        "SIDBANKUM",
+        "JDIHN",
+        "PERATURAN",
+        "PUTUSAN_MA",
+        "MKRI",
+        "LAPOR",
+        "OMBUDSMAN",
+        "KOMNASHAM",
+        "KOMNAS_PEREMPUAN",
+        "KPAI",
+        "KPK",
+        "KEMENAG"
+      ]
+    },
+    {
+      "slug": "bisnis",
+      "name": "Bisnis",
+      "problem_examples": [
+        "Mengembangkan dan memperluas perusahaan",
+        "Perizinan perdagangan, investasi dan ekspor",
+        "Pengadaan pemerintah dan akses pasar",
+        "Pajak, standar, KI dan perlindungan konsumen"
+      ],
+      "source_codes": [
+        "OSS",
+        "KEMENUMKM",
+        "KEMENKOP",
+        "SMESCO",
+        "PLUT",
+        "KUR",
+        "LPDB",
+        "BPJPH",
+        "SIHALAL",
+        "BPOM",
+        "CEK_BPOM",
+        "DJKI",
+        "PDKI",
+        "INAEXPORT",
+        "INATRADE",
+        "LKPP_EKATALOG",
+        "BSN",
+        "HALAL_REG",
+        "JDIHN",
+        "PERATURAN",
+        "LAPOR",
+        "KPK",
+        "ATR_BPN",
+        "SENTUHTANAHKU",
+        "BHUMI",
+        "SIMBG",
+        "KEMENTAN",
+        "BAPANAS",
+        "KKP",
+        "KKP_SATU_DATA",
+        "DJP",
+        "CORETAX",
+        "OJK",
+        "KONTak157",
+        "BI",
+        "BPS",
+        "DATAGO",
+        "KEMENPERIN"
+      ]
+    },
+    {
+      "slug": "pertanian",
+      "name": "Pertanian",
+      "problem_examples": [
+        "Budidaya tanaman, ternak dan perikanan",
+        "Pupuk subsidi, benih, alsintan dan irigasi",
+        "Informasi cuaca, harga dan pangan",
+        "Penyuluhan, riset, teknologi dan akses pasar"
+      ],
+      "source_codes": [
+        "JDIHN",
+        "PERATURAN",
+        "LAPOR",
+        "ATR_BPN",
+        "BHUMI",
+        "PUPR",
+        "BMKG",
+        "KEMENTAN",
+        "PSP",
+        "CEK_PUPUK",
+        "SIMLUHTAN",
+        "ERDKK",
+        "BAPANAS",
+        "BRMP",
+        "CYBEX",
+        "KKP",
+        "KKP_SATU_DATA",
+        "BPS",
+        "DATAGO"
+      ]
+    },
+    {
+      "slug": "rumah",
+      "name": "Rumah",
+      "problem_examples": [
+        "Mencari rumah subsidi/FLPP",
+        "Legalitas tanah, sertifikat dan tata ruang",
+        "PBG, SLF, sanitasi, air dan infrastruktur",
+        "Bantuan perumahan dan pengaduan layanan"
+      ],
+      "source_codes": [
+        "JDIHN",
+        "PERATURAN",
+        "LAPOR",
+        "ATR_BPN",
+        "SENTUHTANAHKU",
+        "BHUMI",
+        "PUPR",
+        "PKP",
+        "TAPERA",
+        "SIKASEP",
+        "SIBARU",
+        "SIMBG",
+        "BMKG",
+        "KEMENSOS",
+        "BPS",
+        "DATAGO"
+      ]
+    },
+    {
+      "slug": "pengelolaan-keuangan",
+      "name": "Pengelolaan Keuangan",
+      "problem_examples": [
+        "Bantuan sosial dan perlindungan sosial",
+        "Pajak pribadi/usaha dan administrasi",
+        "Jaminan kesehatan dan ketenagakerjaan",
+        "Literasi keuangan, pengaduan jasa keuangan, simpanan"
+      ],
+      "source_codes": [
+        "KUR",
+        "KIPK",
+        "PIP",
+        "JMO",
+        "LAPOR",
+        "TAPERA",
+        "SIKASEP",
+        "BAPANAS",
+        "DJP",
+        "CORETAX",
+        "OJK",
+        "KONTak157",
+        "BI",
+        "LPS",
+        "BPJSKES",
+        "CEKBANSOS",
+        "KEMENSOS",
+        "BPS",
+        "DATAGO",
+        "DUKCAPIL",
+        "BPJSKET"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "code": "OSS",
+      "name": "OSS RBA",
+      "url": "https://oss.go.id/",
+      "owner": "BKPM/Kementerian Investasi dan Hilirisasi",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "business_licensing",
+      "scope": "NIB, KBLI, perizinan berbasis risiko, standar dan izin sektoral.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMENUMKM",
+      "name": "Kementerian UMKM",
+      "url": "https://umkm.go.id/",
+      "owner": "Kementerian UMKM",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "policy_program",
+      "scope": "Kebijakan, program, fasilitasi dan pemberdayaan UMKM.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMENKOP",
+      "name": "Kementerian Koperasi",
+      "url": "https://kop.go.id/",
+      "owner": "Kementerian Koperasi",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "cooperative_support",
+      "scope": "Pembentukan, kelembagaan, pembinaan dan program koperasi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SMESCO",
+      "name": "SMESCO Indonesia",
+      "url": "https://smesco.go.id/",
+      "owner": "Kementerian UMKM",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "market_access",
+      "scope": "Fasilitasi pemasaran, kurasi produk, promosi dan akses pasar UMKM.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "PLUT",
+      "name": "PLUT KUMKM",
+      "url": "https://smesta.kemenkopukm.go.id/",
+      "owner": "Kementerian UMKM/Koperasi",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "business_advisory",
+      "scope": "Pendampingan usaha, konsultasi dan pengembangan UMKM; jaringan layanan daerah perlu dipetakan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KUR",
+      "name": "Kredit Usaha Rakyat",
+      "url": "https://kur.ekon.go.id/",
+      "owner": "Kemenko Perekonomian",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "financing",
+      "scope": "Informasi kebijakan, skema dan penyalur KUR; keputusan kredit oleh penyalur.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "LPDB",
+      "name": "LPDB Koperasi",
+      "url": "https://www.lpdb.id/",
+      "owner": "Kementerian Koperasi",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "financing",
+      "scope": "Pembiayaan dana bergulir untuk koperasi dan ekosistem usaha sesuai ketentuan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BPJPH",
+      "name": "BPJPH",
+      "url": "https://bpjph.halal.go.id/",
+      "owner": "Kementerian Agama/BPJPH",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "certification",
+      "scope": "Regulasi, layanan dan informasi sertifikasi halal.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SIHALAL",
+      "name": "SiHALAL",
+      "url": "https://ptsp.halal.go.id/",
+      "owner": "BPJPH",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "certification_application",
+      "scope": "Pengajuan sertifikasi halal; akses akun tidak diotomasi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BPOM",
+      "name": "BPOM",
+      "url": "https://www.pom.go.id/",
+      "owner": "BPOM",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "product_safety",
+      "scope": "Regulasi, izin edar, keamanan pangan/obat/kosmetik dan layanan BPOM.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "CEK_BPOM",
+      "name": "Cek Produk BPOM",
+      "url": "https://cekbpom.pom.go.id/",
+      "owner": "BPOM",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "product_verification",
+      "scope": "Pencarian publik produk terdaftar BPOM.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "DJKI",
+      "name": "Direktorat Jenderal Kekayaan Intelektual",
+      "url": "https://www.dgip.go.id/",
+      "owner": "Kementerian Hukum",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "intellectual_property",
+      "scope": "Merek, hak cipta, paten, desain industri dan layanan KI.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "PDKI",
+      "name": "Pangkalan Data Kekayaan Intelektual",
+      "url": "https://pdki-indonesia.dgip.go.id/",
+      "owner": "DJKI",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "intellectual_property_search",
+      "scope": "Penelusuran publik merek/paten/desain; bukan jaminan persetujuan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "INAEXPORT",
+      "name": "InaExport",
+      "url": "https://inaexport.id/",
+      "owner": "Kementerian Perdagangan",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "export_marketplace",
+      "scope": "Direktori dan promosi produk eksportir Indonesia.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "INATRADE",
+      "name": "INATRADE",
+      "url": "https://inatrade.kemendag.go.id/",
+      "owner": "Kementerian Perdagangan",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "trade_permit",
+      "scope": "Layanan perizinan dan administrasi perdagangan luar negeri.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "LKPP_EKATALOG",
+      "name": "Katalog Elektronik LKPP",
+      "url": "https://e-katalog.lkpp.go.id/",
+      "owner": "LKPP",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "government_procurement",
+      "scope": "Peluang pengadaan pemerintah untuk penyedia; syarat dan proses sesuai LKPP.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BSN",
+      "name": "Badan Standardisasi Nasional",
+      "url": "https://www.bsn.go.id/",
+      "owner": "BSN",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "standards",
+      "scope": "Standar Nasional Indonesia, pembinaan dan informasi standardisasi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "HALAL_REG",
+      "name": "Informasi Jaminan Produk Halal",
+      "url": "https://halal.go.id/",
+      "owner": "BPJPH",
+      "categories": [
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "regulation",
+      "scope": "Informasi kebijakan jaminan produk halal dan kewajiban sertifikasi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SNPMB",
+      "name": "SNPMB",
+      "url": "https://snpmb.id/",
+      "owner": "Kemdiktisaintek",
+      "categories": [
+        "pendidikan"
+      ],
+      "source_type": "admission",
+      "scope": "SNBP, SNBT, UTBK dan informasi seleksi PTN.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KIPK",
+      "name": "KIP Kuliah",
+      "url": "https://kip-kuliah.kemdiktisaintek.go.id/",
+      "owner": "Kemdiktisaintek",
+      "categories": [
+        "pendidikan",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "scholarship",
+      "scope": "Bantuan biaya pendidikan tinggi bagi calon mahasiswa yang memenuhi syarat.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "PIP",
+      "name": "Program Indonesia Pintar",
+      "url": "https://pip.kemendikdasmen.go.id/",
+      "owner": "Kemendikdasmen",
+      "categories": [
+        "pendidikan",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "education_support",
+      "scope": "Informasi bantuan pendidikan dasar/menengah.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "LPDP",
+      "name": "LPDP",
+      "url": "https://lpdp.kemenkeu.go.id/",
+      "owner": "Kemenkeu/LPDP",
+      "categories": [
+        "pendidikan"
+      ],
+      "source_type": "scholarship",
+      "scope": "Beasiswa magister, doktor, non-degree dan program kerja sama.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BIB",
+      "name": "Beasiswa Indonesia Bangkit",
+      "url": "https://beasiswa.kemenag.go.id/",
+      "owner": "Kemenag/LPDP",
+      "categories": [
+        "pendidikan"
+      ],
+      "source_type": "scholarship",
+      "scope": "Beasiswa pendidikan keagamaan dan bidang terkait sesuai periode.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "PDDIKTI",
+      "name": "PDDikti",
+      "url": "https://pddikti.kemdiktisaintek.go.id/",
+      "owner": "Kemdiktisaintek",
+      "categories": [
+        "pendidikan",
+        "pekerjaan"
+      ],
+      "source_type": "institution_lookup",
+      "scope": "Verifikasi perguruan tinggi, program studi dan data pendidikan tinggi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BANPT",
+      "name": "BAN-PT",
+      "url": "https://www.banpt.or.id/",
+      "owner": "BAN-PT",
+      "categories": [
+        "pendidikan"
+      ],
+      "source_type": "accreditation",
+      "scope": "Informasi akreditasi perguruan tinggi dan program studi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SPMB_PT_KIN",
+      "name": "SPAN-PTKIN",
+      "url": "https://span.ptkin.ac.id/",
+      "owner": "Kemenag",
+      "categories": [
+        "pendidikan"
+      ],
+      "source_type": "admission",
+      "scope": "Seleksi prestasi nasional PTKIN.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "UMPTKIN",
+      "name": "UM-PTKIN",
+      "url": "https://um.ptkin.ac.id/",
+      "owner": "Kemenag",
+      "categories": [
+        "pendidikan"
+      ],
+      "source_type": "admission",
+      "scope": "Ujian masuk PTKIN.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMENDIKDASMEN",
+      "name": "Kemendikdasmen",
+      "url": "https://kemendikdasmen.go.id/",
+      "owner": "Kemendikdasmen",
+      "categories": [
+        "pendidikan"
+      ],
+      "source_type": "policy_program",
+      "scope": "Kebijakan pendidikan dasar dan menengah, guru, sekolah dan program.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMDIKTISAINTEK",
+      "name": "Kemdiktisaintek",
+      "url": "https://kemdiktisaintek.go.id/",
+      "owner": "Kemdiktisaintek",
+      "categories": [
+        "pendidikan",
+        "pekerjaan"
+      ],
+      "source_type": "policy_program",
+      "scope": "Kebijakan pendidikan tinggi, riset, beasiswa dan perguruan tinggi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "RUMAH_PENDIDIKAN",
+      "name": "Rumah Pendidikan",
+      "url": "https://rumah.pendidikan.go.id/",
+      "owner": "Kemendikdasmen",
+      "categories": [
+        "pendidikan"
+      ],
+      "source_type": "education_services",
+      "scope": "Ekosistem layanan pendidikan digital; periksa modul yang tersedia.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KAMPUS_MERDEKA",
+      "name": "Kampus Merdeka",
+      "url": "https://kampusmerdeka.kemdikbud.go.id/",
+      "owner": "Kemendikbud/Kemdiktisaintek",
+      "categories": [
+        "pendidikan",
+        "pekerjaan"
+      ],
+      "source_type": "student_program",
+      "scope": "Program pengalaman belajar mahasiswa; verifikasi status program terkini.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BSE",
+      "name": "SIBI Buku Kemendikdasmen",
+      "url": "https://buku.kemendikdasmen.go.id/",
+      "owner": "Kemendikdasmen",
+      "categories": [
+        "pendidikan"
+      ],
+      "source_type": "learning_resources",
+      "scope": "Buku teks dan bahan pembelajaran resmi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BKN",
+      "name": "BKN",
+      "url": "https://www.bkn.go.id/",
+      "owner": "BKN",
+      "categories": [
+        "pendidikan",
+        "pekerjaan"
+      ],
+      "source_type": "civil_service",
+      "scope": "Informasi kebijakan ASN, sekolah kedinasan dan seleksi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SSCASN",
+      "name": "SSCASN",
+      "url": "https://sscasn.bkn.go.id/",
+      "owner": "BKN",
+      "categories": [
+        "pekerjaan"
+      ],
+      "source_type": "recruitment",
+      "scope": "Pendaftaran CPNS dan PPPK sesuai periode.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "DIKDIN",
+      "name": "Dikdin BKN",
+      "url": "https://dikdin.bkn.go.id/",
+      "owner": "BKN",
+      "categories": [
+        "pendidikan",
+        "pekerjaan"
+      ],
+      "source_type": "cadet_school",
+      "scope": "Pendaftaran seleksi sekolah kedinasan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMNAKER",
+      "name": "Kemnaker",
+      "url": "https://kemnaker.go.id/",
+      "owner": "Kemnaker",
+      "categories": [
+        "pekerjaan",
+        "usaha"
+      ],
+      "source_type": "policy_program",
+      "scope": "Kebijakan ketenagakerjaan, pelatihan, perlindungan dan penempatan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KARIRHUB",
+      "name": "Karirhub",
+      "url": "https://karirhub.kemnaker.go.id/",
+      "owner": "Kemnaker",
+      "categories": [
+        "pekerjaan"
+      ],
+      "source_type": "job_matching",
+      "scope": "Informasi lowongan dan layanan pencarian kerja.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "MAGANGHUB",
+      "name": "Maganghub",
+      "url": "https://app.maganghub.kemnaker.go.id/lowongan",
+      "owner": "Kemnaker",
+      "categories": [
+        "pekerjaan",
+        "pendidikan"
+      ],
+      "source_type": "internship",
+      "scope": "Informasi lowongan pemagangan dan program batch.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SKILLHUB",
+      "name": "Skillhub",
+      "url": "https://skillhub.kemnaker.go.id/",
+      "owner": "Kemnaker",
+      "categories": [
+        "pekerjaan",
+        "pendidikan",
+        "usaha"
+      ],
+      "source_type": "training",
+      "scope": "Pelatihan vokasi dan peningkatan kompetensi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SIAPKERJA",
+      "name": "SIAPKerja",
+      "url": "https://siapkerja.kemnaker.go.id/",
+      "owner": "Kemnaker",
+      "categories": [
+        "pekerjaan"
+      ],
+      "source_type": "employment_services",
+      "scope": "Ekosistem layanan ketenagakerjaan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "JMO",
+      "name": "JMO BPJS Ketenagakerjaan",
+      "url": "https://www.bpjsketenagakerjaan.go.id/",
+      "owner": "BPJS Ketenagakerjaan",
+      "categories": [
+        "pekerjaan",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "social_security",
+      "scope": "Informasi jaminan sosial ketenagakerjaan dan hak peserta.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMENPANRB",
+      "name": "Kementerian PANRB",
+      "url": "https://www.menpan.go.id/",
+      "owner": "Kementerian PANRB",
+      "categories": [
+        "pekerjaan"
+      ],
+      "source_type": "civil_service_policy",
+      "scope": "Kebijakan reformasi birokrasi dan pengadaan ASN.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "TNI",
+      "name": "Rekrutmen TNI",
+      "url": "https://rekrutmen-tni.mil.id/",
+      "owner": "Mabes TNI",
+      "categories": [
+        "pekerjaan",
+        "pendidikan"
+      ],
+      "source_type": "military_recruitment",
+      "scope": "Penerimaan Taruna, Bintara, Tamtama dan jalur prajurit sesuai pengumuman.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "POLRI",
+      "name": "Penerimaan Polri",
+      "url": "https://penerimaan.polri.go.id/",
+      "owner": "Polri",
+      "categories": [
+        "pekerjaan",
+        "pendidikan"
+      ],
+      "source_type": "police_recruitment",
+      "scope": "Penerimaan Akpol, Bintara dan Tamtama.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BPHN",
+      "name": "BPHN",
+      "url": "https://bphn.go.id/",
+      "owner": "Kementerian Hukum",
+      "categories": [
+        "hukum"
+      ],
+      "source_type": "legal_aid",
+      "scope": "Informasi bantuan hukum, penyuluhan dan layanan hukum.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SIDBANKUM",
+      "name": "Sidbankum",
+      "url": "https://sidbankum.bphn.go.id/",
+      "owner": "BPHN",
+      "categories": [
+        "hukum"
+      ],
+      "source_type": "legal_aid_directory",
+      "scope": "Informasi organisasi bantuan hukum terakreditasi; cek cakupan wilayah.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "JDIHN",
+      "name": "JDIHN",
+      "url": "https://jdihn.go.id/",
+      "owner": "BPHN",
+      "categories": [
+        "hukum",
+        "bisnis",
+        "usaha",
+        "rumah",
+        "pertanian"
+      ],
+      "source_type": "legal_information",
+      "scope": "Jaringan dokumentasi dan informasi hukum nasional.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "PERATURAN",
+      "name": "Peraturan.go.id",
+      "url": "https://peraturan.go.id/",
+      "owner": "Kementerian Hukum",
+      "categories": [
+        "hukum",
+        "bisnis",
+        "usaha",
+        "rumah",
+        "pertanian"
+      ],
+      "source_type": "legal_information",
+      "scope": "Basis data peraturan perundang-undangan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "PUTUSAN_MA",
+      "name": "Direktori Putusan Mahkamah Agung",
+      "url": "https://putusan3.mahkamahagung.go.id/",
+      "owner": "Mahkamah Agung",
+      "categories": [
+        "hukum"
+      ],
+      "source_type": "court_decisions",
+      "scope": "Penelusuran putusan pengadilan yang dipublikasikan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "MKRI",
+      "name": "Mahkamah Konstitusi",
+      "url": "https://www.mkri.id/",
+      "owner": "Mahkamah Konstitusi",
+      "categories": [
+        "hukum"
+      ],
+      "source_type": "constitutional_law",
+      "scope": "Putusan, perkara dan informasi hukum tata negara.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "LAPOR",
+      "name": "SP4N-LAPOR!",
+      "url": "https://www.lapor.go.id/",
+      "owner": "Kementerian PANRB/Kemendagri/KSP",
+      "categories": [
+        "hukum",
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "bisnis",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "public_complaints",
+      "scope": "Pengaduan pelayanan publik dan aspirasi; bukan pengganti laporan pidana/peradilan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "OMBUDSMAN",
+      "name": "Ombudsman RI",
+      "url": "https://ombudsman.go.id/",
+      "owner": "Ombudsman RI",
+      "categories": [
+        "hukum"
+      ],
+      "source_type": "maladministration_complaint",
+      "scope": "Pengaduan dugaan maladministrasi pelayanan publik.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KOMNASHAM",
+      "name": "Komnas HAM",
+      "url": "https://www.komnasham.go.id/",
+      "owner": "Komnas HAM",
+      "categories": [
+        "hukum"
+      ],
+      "source_type": "human_rights",
+      "scope": "Informasi dan pengaduan dugaan pelanggaran HAM.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KOMNAS_PEREMPUAN",
+      "name": "Komnas Perempuan",
+      "url": "https://komnasperempuan.go.id/",
+      "owner": "Komnas Perempuan",
+      "categories": [
+        "hukum"
+      ],
+      "source_type": "women_rights",
+      "scope": "Informasi, kajian dan rujukan layanan terkait kekerasan terhadap perempuan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KPAI",
+      "name": "KPAI",
+      "url": "https://www.kpai.go.id/",
+      "owner": "KPAI",
+      "categories": [
+        "hukum",
+        "pendidikan"
+      ],
+      "source_type": "child_protection",
+      "scope": "Pengaduan dan perlindungan hak anak.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KPK",
+      "name": "KPK",
+      "url": "https://www.kpk.go.id/",
+      "owner": "KPK",
+      "categories": [
+        "hukum",
+        "bisnis"
+      ],
+      "source_type": "corruption_prevention",
+      "scope": "Pencegahan dan pelaporan dugaan korupsi melalui kanal resmi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "ATR_BPN",
+      "name": "ATR/BPN",
+      "url": "https://www.atrbpn.go.id/",
+      "owner": "Kementerian ATR/BPN",
+      "categories": [
+        "rumah",
+        "usaha",
+        "bisnis",
+        "pertanian"
+      ],
+      "source_type": "land_administration",
+      "scope": "Informasi pertanahan, tata ruang dan layanan pertanahan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SENTUHTANAHKU",
+      "name": "Sentuh Tanahku",
+      "url": "https://www.atrbpn.go.id/layanan/sentuh-tanahku",
+      "owner": "ATR/BPN",
+      "categories": [
+        "rumah",
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "land_services",
+      "scope": "Aplikasi/layanan informasi berkas dan data pertanahan; akses personal tidak diambil.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BHUMI",
+      "name": "BHUMI ATR/BPN",
+      "url": "https://bhumi.atrbpn.go.id/",
+      "owner": "ATR/BPN",
+      "categories": [
+        "rumah",
+        "pertanian",
+        "bisnis"
+      ],
+      "source_type": "geospatial_land",
+      "scope": "Peta tematik pertanahan dan informasi geospasial publik.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "PUPR",
+      "name": "Kementerian Pekerjaan Umum",
+      "url": "https://pu.go.id/",
+      "owner": "Kementerian PU",
+      "categories": [
+        "rumah",
+        "pertanian",
+        "usaha"
+      ],
+      "source_type": "housing_infrastructure",
+      "scope": "Kebijakan infrastruktur, air minum, sanitasi, jalan dan perumahan terkait.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "PKP",
+      "name": "Kementerian Perumahan dan Kawasan Permukiman",
+      "url": "https://pkp.go.id/",
+      "owner": "Kementerian PKP",
+      "categories": [
+        "rumah"
+      ],
+      "source_type": "housing_policy",
+      "scope": "Program dan kebijakan perumahan serta kawasan permukiman.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "TAPERA",
+      "name": "BP Tapera",
+      "url": "https://www.tapera.go.id/",
+      "owner": "BP Tapera",
+      "categories": [
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "housing_finance",
+      "scope": "Informasi tabungan perumahan dan fasilitas pembiayaan sesuai ketentuan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SIKASEP",
+      "name": "SiKasep FLPP",
+      "url": "https://sikasep.tapera.go.id/",
+      "owner": "BP Tapera",
+      "categories": [
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "subsidized_housing",
+      "scope": "Aplikasi pencarian rumah subsidi/FLPP; cek ketersediaan dan syarat melalui kanal resmi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SIBARU",
+      "name": "SIBARU",
+      "url": "https://sibaru.pu.go.id/",
+      "owner": "Kementerian PU",
+      "categories": [
+        "rumah"
+      ],
+      "source_type": "housing_program",
+      "scope": "Informasi program bantuan perumahan; status program dan portal harus diverifikasi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SIMBG",
+      "name": "SIMBG",
+      "url": "https://simbg.pu.go.id/",
+      "owner": "Kementerian PU/Pemda",
+      "categories": [
+        "rumah",
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "building_permit",
+      "scope": "Persetujuan Bangunan Gedung dan Sertifikat Laik Fungsi sesuai kewenangan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BMKG",
+      "name": "BMKG",
+      "url": "https://www.bmkg.go.id/",
+      "owner": "BMKG",
+      "categories": [
+        "pertanian",
+        "rumah",
+        "usaha"
+      ],
+      "source_type": "weather_climate",
+      "scope": "Cuaca, iklim, peringatan dini dan informasi iklim untuk keputusan usaha/tani.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMENTAN",
+      "name": "Kementerian Pertanian",
+      "url": "https://pertanian.go.id/",
+      "owner": "Kementerian Pertanian",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "agriculture_policy",
+      "scope": "Kebijakan, program, bantuan dan informasi sektor pertanian.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "PSP",
+      "name": "Ditjen Prasarana dan Sarana Pertanian",
+      "url": "https://psp.pertanian.go.id/",
+      "owner": "Kementerian Pertanian",
+      "categories": [
+        "pertanian"
+      ],
+      "source_type": "farm_inputs",
+      "scope": "Pupuk bersubsidi, alsintan, irigasi pertanian dan prasarana sarana.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "CEK_PUPUK",
+      "name": "Cek Pupuk Bersubsidi",
+      "url": "https://pupukbersubsidi.pertanian.go.id/ceksubsidi/search",
+      "owner": "Kementerian Pertanian",
+      "categories": [
+        "pertanian"
+      ],
+      "source_type": "subsidy_lookup",
+      "scope": "Informasi pengecekan alokasi pupuk bersubsidi; jangan mengambil data personal massal.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "SIMLUHTAN",
+      "name": "SIMLUHTAN",
+      "url": "https://simluhtan.pertanian.go.id/",
+      "owner": "Kementerian Pertanian",
+      "categories": [
+        "pertanian"
+      ],
+      "source_type": "farmer_registry",
+      "scope": "Sistem data kelembagaan/penyuluhan pertanian; akses terbatas, bukan scraping publik.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "ERDKK",
+      "name": "e-RDKK",
+      "url": "https://erdkk.pertanian.go.id/",
+      "owner": "Kementerian Pertanian",
+      "categories": [
+        "pertanian"
+      ],
+      "source_type": "subsidy_administration",
+      "scope": "Sistem administrasi kebutuhan pupuk bersubsidi; akses petugas/kelompok, bukan endpoint publik.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BAPANAS",
+      "name": "Badan Pangan Nasional",
+      "url": "https://bapanas.go.id/",
+      "owner": "Bapanas",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "bisnis",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "food_policy",
+      "scope": "Harga, pasokan, cadangan pangan, stabilisasi dan kebijakan pangan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BRMP",
+      "name": "Badan Perakitan dan Modernisasi Pertanian",
+      "url": "https://brmp.pertanian.go.id/",
+      "owner": "Kementerian Pertanian",
+      "categories": [
+        "pertanian"
+      ],
+      "source_type": "agriculture_research",
+      "scope": "Inovasi, teknologi, standar dan rekomendasi pertanian.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "CYBEX",
+      "name": "Cyber Extension Pertanian",
+      "url": "https://cybex.pertanian.go.id/",
+      "owner": "Kementerian Pertanian",
+      "categories": [
+        "pertanian",
+        "pendidikan"
+      ],
+      "source_type": "agriculture_extension",
+      "scope": "Materi penyuluhan dan pengetahuan teknis pertanian.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KKP",
+      "name": "Kementerian Kelautan dan Perikanan",
+      "url": "https://kkp.go.id/",
+      "owner": "KKP",
+      "categories": [
+        "pertanian",
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "fisheries",
+      "scope": "Program perikanan, budidaya, tangkap, bantuan dan perizinan sektor.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KKP_SATU_DATA",
+      "name": "Satu Data KKP",
+      "url": "https://satudata.kkp.go.id/",
+      "owner": "KKP",
+      "categories": [
+        "pertanian",
+        "bisnis"
+      ],
+      "source_type": "open_data",
+      "scope": "Data statistik kelautan dan perikanan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "DJP",
+      "name": "Direktorat Jenderal Pajak",
+      "url": "https://www.pajak.go.id/",
+      "owner": "Kementerian Keuangan",
+      "categories": [
+        "pengelolaan-keuangan",
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "tax_services",
+      "scope": "Informasi pajak, edukasi, pelaporan dan administrasi perpajakan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "CORETAX",
+      "name": "Coretax DJP",
+      "url": "https://coretaxdjp.pajak.go.id/",
+      "owner": "DJP",
+      "categories": [
+        "pengelolaan-keuangan",
+        "usaha",
+        "bisnis"
+      ],
+      "source_type": "tax_services",
+      "scope": "Administrasi perpajakan; transaksi akun tidak diotomasi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "OJK",
+      "name": "Otoritas Jasa Keuangan",
+      "url": "https://www.ojk.go.id/",
+      "owner": "OJK",
+      "categories": [
+        "pengelolaan-keuangan",
+        "bisnis",
+        "usaha"
+      ],
+      "source_type": "financial_regulation",
+      "scope": "Edukasi keuangan, perlindungan konsumen dan pengawasan jasa keuangan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KONTak157",
+      "name": "Kontak OJK 157",
+      "url": "https://kontak157.ojk.go.id/",
+      "owner": "OJK",
+      "categories": [
+        "pengelolaan-keuangan",
+        "bisnis"
+      ],
+      "source_type": "financial_complaint",
+      "scope": "Pengaduan dan layanan konsumen sektor jasa keuangan.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BI",
+      "name": "Bank Indonesia",
+      "url": "https://www.bi.go.id/",
+      "owner": "Bank Indonesia",
+      "categories": [
+        "pengelolaan-keuangan",
+        "bisnis"
+      ],
+      "source_type": "monetary_payment",
+      "scope": "Informasi sistem pembayaran, kebijakan moneter, kurs dan edukasi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "LPS",
+      "name": "Lembaga Penjamin Simpanan",
+      "url": "https://www.lps.go.id/",
+      "owner": "LPS",
+      "categories": [
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "deposit_insurance",
+      "scope": "Informasi penjaminan simpanan dan resolusi bank.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BPJSKES",
+      "name": "BPJS Kesehatan",
+      "url": "https://www.bpjs-kesehatan.go.id/",
+      "owner": "BPJS Kesehatan",
+      "categories": [
+        "pengelolaan-keuangan",
+        "pekerjaan"
+      ],
+      "source_type": "social_security",
+      "scope": "Jaminan kesehatan nasional dan hak/kewajiban peserta.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "CEKBANSOS",
+      "name": "Cek Bansos",
+      "url": "https://cekbansos.kemensos.go.id/",
+      "owner": "Kementerian Sosial",
+      "categories": [
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "social_assistance",
+      "scope": "Informasi pengecekan bantuan sosial; jangan scrape data penerima atau NIK.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMENSOS",
+      "name": "Kementerian Sosial",
+      "url": "https://kemensos.go.id/",
+      "owner": "Kementerian Sosial",
+      "categories": [
+        "pengelolaan-keuangan",
+        "pendidikan",
+        "rumah"
+      ],
+      "source_type": "social_assistance",
+      "scope": "Program perlindungan sosial dan bantuan masyarakat.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BPS",
+      "name": "Badan Pusat Statistik",
+      "url": "https://www.bps.go.id/",
+      "owner": "BPS",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "bisnis",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "official_statistics",
+      "scope": "Statistik resmi sosial, ekonomi, harga, kemiskinan, pendidikan dan tenaga kerja.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "DATAGO",
+      "name": "Satu Data Indonesia",
+      "url": "https://data.go.id/",
+      "owner": "Bappenas",
+      "categories": [
+        "usaha",
+        "pendidikan",
+        "pekerjaan",
+        "bisnis",
+        "pertanian",
+        "rumah",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "open_data",
+      "scope": "Katalog data pemerintah pusat/daerah; cek metadata, pemilik dan lisensi tiap dataset.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "DUKCAPIL",
+      "name": "Dukcapil Kemendagri",
+      "url": "https://dukcapil.kemendagri.go.id/",
+      "owner": "Kemendagri",
+      "categories": [
+        "pengelolaan-keuangan",
+        "pekerjaan",
+        "pendidikan"
+      ],
+      "source_type": "civil_registration",
+      "scope": "Informasi administrasi kependudukan; tidak untuk pengambilan data pribadi.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "BPJSKET",
+      "name": "BPJS Ketenagakerjaan",
+      "url": "https://www.bpjsketenagakerjaan.go.id/",
+      "owner": "BPJS Ketenagakerjaan",
+      "categories": [
+        "pekerjaan",
+        "pengelolaan-keuangan"
+      ],
+      "source_type": "social_security",
+      "scope": "Jaminan sosial ketenagakerjaan, klaim dan informasi peserta.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMENAG",
+      "name": "Kementerian Agama",
+      "url": "https://kemenag.go.id/",
+      "owner": "Kemenag",
+      "categories": [
+        "pendidikan",
+        "usaha",
+        "hukum"
+      ],
+      "source_type": "religious_education",
+      "scope": "Pendidikan keagamaan, layanan keagamaan dan kebijakan halal.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    },
+    {
+      "code": "KEMENPERIN",
+      "name": "Kementerian Perindustrian",
+      "url": "https://kemenperin.go.id/",
+      "owner": "Kemenperin",
+      "categories": [
+        "usaha",
+        "bisnis",
+        "pekerjaan",
+        "pendidikan"
+      ],
+      "source_type": "industry_support",
+      "scope": "Pembinaan industri, vokasi, standardisasi dan fasilitas industri.",
+      "authority_level": "A",
+      "verification_status": "pending",
+      "permission_status": "pending",
+      "endpoint_enabled": false,
+      "access_method": "manual_review",
+      "refresh_policy": "weekly_or_announcement_driven",
+      "notes": "Kandidat kanal resmi berdasarkan domain/instansi pemilik. Verifikasi ulang kepemilikan, redirect, layanan aktif, ketentuan akses dan izin sebelum ingestion. Tidak semua portal merupakan data terbuka; layanan berakun/terbatas tidak boleh di-scrape."
+    }
+  ],
+  "policy": {
+    "default_verification_status": "pending",
+    "default_permission_status": "pending",
+    "endpoint_enabled_by_default": false,
+    "authority_level": "A",
+    "do_not_scrape_personal_data": true,
+    "do_not_automate_authenticated_transactions": true,
+    "source_claims_must_be_evidence_linked": true,
+    "source_is_not_opportunity": true,
+    "local_services_require_province_regency_discovery": true
+  }
+}
